@@ -1,0 +1,23 @@
+{
+  "id": "2025-05-06-ai-practitioner",
+  "topic": "AI Practitioner",
+  "domain": "ai",
+  "platform": "AWS",
+  "source_type": "course",
+  "url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+  "tags": [],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2025-05-06",
+  "updated": "2026-12-16",
+  "rating": 1,
+  "notion_id": "1ebf64f699d980fba3efce7fc11f6c7a"
+}

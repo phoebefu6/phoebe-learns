@@ -1,0 +1,23 @@
+{
+  "id": "2025-10-11-devops-engineer",
+  "topic": "DevOps Engineer",
+  "domain": "deng",
+  "platform": "AWS",
+  "source_type": "course",
+  "url": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+  "tags": [],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2025-10-11",
+  "updated": "2026-12-16",
+  "rating": 1,
+  "notion_id": "289f64f699d980a19b58eda646e7e50e"
+}
