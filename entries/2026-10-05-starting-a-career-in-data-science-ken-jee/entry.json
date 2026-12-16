@@ -9,7 +9,7 @@
     "data-science",
     "career"
   ],
-  "status": "to-do",
+  "status": "done",
   "start_date": null,
   "end_date": null,
   "supporting_doc": "notes.md",
@@ -20,7 +20,8 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2026-10-05",
-  "updated": "2026-10-15",
+  "updated": "2026-12-16",
   "rating": 1,
-  "notion_id": "3f9f64f699d981538e73dab5e009263c"
+  "notion_id": "3f9f64f699d981538e73dab5e009263c",
+  "end_date_unknown": true
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "site": "https://phoebefu6.github.io/phoebe-learns/",
  "domains": [
   {
@@ -100,6 +100,82 @@
   }
  ],
  "entries": [
+  {
+   "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
+   "topic": "Starting a Career in Data Science (Ken Jee)",
+   "domain": "career",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
+   "tags": [
+    "data-science",
+    "career"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-10-05",
+   "updated": "2026-12-16",
+   "rating": 1,
+   "notion_id": "3f9f64f699d981538e73dab5e009263c",
+   "end_date_unknown": true,
+   "domain_name": "Career & Exams",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2026-10-05-git-and-github",
+   "topic": "Git and GitHub",
+   "domain": "prog",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/git-and-github/",
+   "tags": [
+    "git",
+    "github"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-10-05",
+   "updated": "2026-12-16",
+   "rating": 1,
+   "notion_id": "3f9f64f699d98157bebdffad52ca72b8",
+   "end_date_unknown": true,
+   "domain_name": "Programming & Dev Tools",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
   {
    "id": "2026-12-15-pdpa-practitioner-exam-prep-juzpass",
    "topic": "PDPA Practitioner Exam Prep (JuzPass)",
@@ -1076,43 +1152,6 @@
    "rating": 1,
    "notion_id": "3f9f64f699d981bd8237e56b09452923",
    "domain_name": "Data Science",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
-   "topic": "Starting a Career in Data Science (Ken Jee)",
-   "domain": "career",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
-   "tags": [
-    "data-science",
-    "career"
-   ],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-10-05",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "3f9f64f699d981538e73dab5e009263c",
-   "domain_name": "Career & Exams",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -2502,43 +2541,6 @@
    "rating": 1,
    "notion_id": "3f9f64f699d98106a4c7ef7c6d3d6a0b",
    "domain_name": "Data Science",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2026-10-05-git-and-github",
-   "topic": "Git and GitHub",
-   "domain": "prog",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/git-and-github/",
-   "tags": [
-    "git",
-    "github"
-   ],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-10-05",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "3f9f64f699d98157bebdffad52ca72b8",
-   "domain_name": "Programming & Dev Tools",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -12833,13 +12835,13 @@
     "2024-08-17-mlops-fundamentals",
     "2024-07-17-mlops-with-aws-bootcamp-zero-to-hero-series",
     "2025-04-28-devops-cloud-and-agile-foundations-specialization",
+    "2026-10-05-git-and-github",
     "2025-02-14-course-19af64f6",
     "2026-06-23-python",
     "2025-01-14-advance-your-python-skills-for-data-science",
     "2026-06-02-appsheet-developer",
     "2026-10-05-dates-and-times-in-python",
     "2025-04-28-end-to-end-web-development-ui-databases-apis",
-    "2026-10-05-git-and-github",
     "2025-04-28-html-css-and-javascript-for-web-developers-specialization",
     "2026-10-05-intermediate-python-programming",
     "2026-10-05-intro-to-shell",
@@ -12939,11 +12941,11 @@
     "2024-12-26-whole-systems-thinking-thinking-like-a-ceo",
     "2024-11-10-how-to-design-and-deliver-training-programs",
     "2026-07-06-teaching-ai-fluency",
+    "2026-10-05-starting-a-career-in-data-science-ken-jee",
     "2024-07-17-aws-interview-guide-get-ready-for-aws-interview",
     "2025-01-14-moving-from-data-analyst-to-data-scientist",
     "2026-10-05-python-coding-interview-prep",
-    "2026-10-05-sql-for-data-science-interviews",
-    "2026-10-05-starting-a-career-in-data-science-ken-jee"
+    "2026-10-05-sql-for-data-science-interviews"
    ],
    "districts": [
     {
@@ -13148,9 +13150,9 @@
    "est_hours": 1.5,
    "season_start": "2026-10-14"
   },
-  "done": 66,
+  "done": 68,
   "in_progress": 56,
-  "to_do": 175,
+  "to_do": 173,
   "streak": {
    "current": 0,
    "best": 9,
@@ -13294,9 +13296,9 @@
     "kind": "domain",
     "name": "First in Programming & Dev Tools",
     "rule": "Finish a Programming & Dev Tools course.",
-    "earned": false,
+    "earned": true,
     "earned_on": null,
-    "by": null,
+    "by": "2026-10-05-git-and-github",
     "latest": false
    },
    {
@@ -13404,9 +13406,9 @@
     "kind": "domain",
     "name": "First in Career & Exams",
     "rule": "Finish a Career & Exams course.",
-    "earned": false,
+    "earned": true,
     "earned_on": null,
-    "by": null,
+    "by": "2026-10-05-starting-a-career-in-data-science-ken-jee",
     "latest": false
    },
    {
@@ -13472,6 +13474,48 @@
   ]
  },
  "nodes": [
+  {
+   "id": "e:2026-10-05-starting-a-career-in-data-science-ken-jee",
+   "type": "entry",
+   "label": "Starting a Career in Data Science (Ken Jee)",
+   "domain": "career",
+   "domain_name": "Career & Exams",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "data-science",
+    "career"
+   ],
+   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
+   "entries": [
+    {
+     "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
+     "topic": "Starting a Career in Data Science (Ken Jee)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-10-05-git-and-github",
+   "type": "entry",
+   "label": "Git and GitHub",
+   "domain": "prog",
+   "domain_name": "Programming & Dev Tools",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "git",
+    "github"
+   ],
+   "url": "https://365datascience.com/courses/git-and-github/",
+   "entries": [
+    {
+     "id": "2026-10-05-git-and-github",
+     "topic": "Git and GitHub"
+    }
+   ],
+   "degree": 0
+  },
   {
    "id": "e:2026-12-15-pdpa-practitioner-exam-prep-juzpass",
    "type": "entry",
@@ -14285,27 +14329,6 @@
    "degree": 0
   },
   {
-   "id": "e:2026-10-05-starting-a-career-in-data-science-ken-jee",
-   "type": "entry",
-   "label": "Starting a Career in Data Science (Ken Jee)",
-   "domain": "career",
-   "domain_name": "Career & Exams",
-   "platform": "365 Data Science",
-   "status": "to-do",
-   "tags": [
-    "data-science",
-    "career"
-   ],
-   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
-   "entries": [
-    {
-     "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
-     "topic": "Starting a Career in Data Science (Ken Jee)"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2026-10-05-sql-tableau",
    "type": "entry",
    "label": "SQL + Tableau",
@@ -15082,27 +15105,6 @@
     {
      "id": "2026-10-05-how-to-think-like-a-data-scientist",
      "topic": "How to Think Like a Data Scientist"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-10-05-git-and-github",
-   "type": "entry",
-   "label": "Git and GitHub",
-   "domain": "prog",
-   "domain_name": "Programming & Dev Tools",
-   "platform": "365 Data Science",
-   "status": "to-do",
-   "tags": [
-    "git",
-    "github"
-   ],
-   "url": "https://365datascience.com/courses/git-and-github/",
-   "entries": [
-    {
-     "id": "2026-10-05-git-and-github",
-     "topic": "Git and GitHub"
     }
    ],
    "degree": 0
