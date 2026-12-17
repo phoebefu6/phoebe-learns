@@ -1,4 +1,10 @@
 <!-- @css -->
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.go a{font:600 15px/1.2 var(--head);min-height:44px;padding:12px 18px;border:2px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);color:var(--ink);display:inline-flex;align-items:center}
+.go a:first-child{background:var(--plum);color:#fff}
+.go a:active{transform:translateY(4px);box-shadow:none}
+.go a:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.status,.panel-tint{border-radius:14px}
 .entry-head{padding:48px 0 36px;border-bottom:1px solid var(--hair)}
 .entry-head .kick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
 .entry-head h1{max-width:24ch}
@@ -45,8 +51,9 @@
 <header class="entry-head">
   <div class="kick rise d1"><span class="kicker">{{domain_name}}</span><span class="kicker">&middot;</span><span class="kicker">{{platform}}</span><span class="kicker">&middot;</span>{{status_chip}}{{rating}}</div>
   <h1 class="rise d2">{{topic}}</h1>
-  <div class="meta rise d3"><span class="num">{{dates}}</span>{{source_link}}<div class="tags">{{tag_chips}}</div></div>
-  <a class="back rise d3" href="{{root}}index.html">Back to the learning DB</a>
+  <div class="meta rise d3"><span class="num">{{dates}}</span><div class="tags">{{tag_chips}}</div></div>
+  <div class="go rise d3">{{actions}}</div>
+  <a class="back rise d3" href="{{root}}index.html">Back to today</a>
 </header>
 {{ideas_block}}
 <section class="block" id="notes">
@@ -54,6 +61,6 @@
   <div class="prose">{{notes_html}}</div>
 </section>
 {{research_block}}
-<p><a class="back" href="{{root}}index.html">Back to the learning DB</a></p>
+<p><a class="back" href="{{root}}index.html">Back to today</a></p>
 <!-- @script -->
 /* entry pages are fully rendered by build.py; nothing to run */

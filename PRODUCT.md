@@ -18,23 +18,23 @@ The homepage must pull her back daily and make the next course to take obvious.
 Success: she finishes courses because the board makes progress visible and the next move clear.
 
 ## Positioning
-Every tile on the board is backed by real research (36 tiered references per researched course),
-not a checkbox. The game state is computed from the entries: XP from course hours, bosses from
-unfinished courses, conquest from finished ones.
+One small step today, not a backlog. The homepage names one course and one 15-minute action, keeps
+three courses on the desk, and shows finished courses as floors in a city. Every floor is a real finish.
 
 ## Operating Context
 Courses live in the Notion database All Courses (source of truth) and sync to entries/ daily.
 The paste-a-link box opens a pre-filled GitHub issue form; a workflow adds the course to Notion
 and rebuilds. Research entries are still written by the learning-buddy skill in Claude Code, and
-the card buttons copy its commands (`learning buddy start <id>`, `mark <id> done`).
+started by typing its commands there (`learning buddy start <id>`, `mark <id> done`).
 Static GitHub Pages site, built by a stdlib Python build.py; every page embeds its data inline.
 
 ## Capabilities and Constraints
 - Domains are the 18 hub bucket ids; status is to-do, in-progress, done.
 - Hours are often unknown (64 imported 365 Data Science to-dos); the game uses a 1.5 h estimate
   marked "est." and a missing field must never make a course look finished.
-- Today: 66 entries, 0 done, 2 in progress, 10 domains. The empty-progress state is the common
-  state for now and must look like a starting line, not a broken board.
+- 2026-12-17: 350 entries, 76 done, 56 in progress. Never present the open ones as debt.
+- Steps, desk and timer live in the browser's localStorage (`phoebe-learns-v2`); they do not sync
+  between devices. Finishing a course is still recorded in Notion only.
 
 ## Brand Commitments
 - Palette and fonts are locked (design.md, Plum and peach): white paper only, plum #9333EA, ink
@@ -47,7 +47,7 @@ Static GitHub Pages site, built by a stdlib Python build.py; every page embeds i
 
 ## Evidence on Hand
 entries/*/entry.json (66), two fully researched entries, the network page, the quest-map data.
-No real completions yet; do not fabricate progress.
+76 real completions, 54 with a finish date; do not fabricate progress.
 
 ## Product Principles
 1. The next course to take is always one glance away.

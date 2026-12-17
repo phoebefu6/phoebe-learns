@@ -370,67 +370,10 @@ def badges(entries: list[dict], domains: list[dict]) -> list[dict]:
     return out
 
 
-TRACK_RANK = {"done": 0, "in-progress": 1, "to-do": 2}
-
-
-def board_state(entries: list[dict], domains: list[dict]) -> dict:
-    """The homepage board: one loop track of every entry, plus where the pawn stands.
-
-    Track order: districts (domains) in domains.json order, unknown domains last;
-    inside a district, done squares lead (ground already covered), then in-progress,
-    then to-do, each by topic. The pawn stands on the first in-progress square
-    (index into track) or on START (-1) when nothing is in progress. next_ids are the
-    next three not-done squares after the pawn, wrapping round the loop.
-    Each district carries "pattern": its index in domains.json, so a district keeps
-    its printed strip pattern as courses are added.
-    """
-    order = {d["id"]: i for i, d in enumerate(domains)}
-    names = {d["id"]: d["name"] for d in domains}
-    ordered = sorted(entries, key=lambda e: (order.get(e["domain"], len(order)), e["domain"],
-                                             TRACK_RANK[e["status"]], e["topic"].lower(), e["id"]))
-    track = [e["id"] for e in ordered]
-    districts: list[dict] = []
-    for i, e in enumerate(ordered):
-        if not districts or districts[-1]["id"] != e["domain"]:
-            districts.append({"id": e["domain"], "name": names.get(e["domain"], e["domain"]),
-                              "pattern": order.get(e["domain"], len(order)), "start": i, "count": 0})
-        districts[-1]["count"] += 1
-    status = {e["id"]: e["status"] for e in entries}
-    pawn = next((i for i, eid in enumerate(track) if status[eid] == "in-progress"), -1)
-    nxt: list[str] = []
-    n = len(track)
-    for k in range(1, n + 1):
-        j = (pawn + k) % n if n else 0
-        if j == pawn or not n:
-            break
-        if status[track[j]] != "done":
-            nxt.append(track[j])
-        if len(nxt) == 3:
-            break
-
-    # Validate here, once: the page trusts these numbers.
-    problems = []
-    if sorted(track) != sorted(e["id"] for e in entries) or len(set(track)) != len(track):
-        problems.append("track must hold every entry exactly once")
-    if sum(d["count"] for d in districts) != n or len({d["id"] for d in districts}) != len(districts):
-        problems.append("each district must be one contiguous run covering the track")
-    if pawn != -1 and status[track[pawn]] != "in-progress":
-        problems.append("pawn must stand on an in-progress square")
-    if pawn == -1 and any(s == "in-progress" for s in status.values()):
-        problems.append("pawn on START while a course is in progress")
-    if len(set(nxt)) != len(nxt) or any(status[x] == "done" for x in nxt) or (pawn != -1 and track[pawn] in nxt):
-        problems.append("next_ids must be distinct, not done, and not the pawn's square")
-    if len(nxt) != min(3, sum(1 for s in status.values() if s != "done") - (1 if pawn != -1 else 0)):
-        problems.append("next_ids must hold three squares when three not-done squares exist")
-    if problems:
-        sys.exit("build aborted: board_state invalid: " + "; ".join(problems))
-    return {"track": track, "districts": districts, "pawn_index": pawn, "next_ids": nxt}
-
-
 def game_state(entries: list[dict], domains: list[dict]) -> dict:
     total_xp = sum(course_xp(e)["xp"] for e in entries)
     lvl = level_for(total_xp)
-    return {"xp": total_xp, **lvl, "board": board_state(entries, domains),
+    return {"xp": total_xp, **lvl,
             "levels": [{"level": i + 1, "rank": r, "threshold": t} for i, (r, t) in enumerate(zip(RANKS, LEVEL_THRESHOLDS))],
             "rule": {"xp_per_hour": 100, "est_hours": EST_HOURS, "season_start": SEASON_START},
             "done": sum(1 for e in entries if e["status"] == "done"),
@@ -475,7 +418,8 @@ def cited(r: dict) -> str:
 
 
 def date_line(e: dict) -> str:
-    s, t = e.get("start_date"), e.get("end_date")
+    s = e.get("start_date")
+    t = e.get("end_date") if e.get("status") == "done" else None  # Notion has end dates on a few unfinished rows
     if s and t:
         return f"{s} to {t}"
     if s:
@@ -484,6 +428,8 @@ def date_line(e: dict) -> str:
         return f"finished {t}"
     if e.get("status") == "done":
         return "finished, date not recorded"
+    if e.get("status") == "in-progress":
+        return "started, date not recorded"
     return "not started"
 
 
@@ -567,17 +513,22 @@ def render_entry(e: dict, names: dict, base: str, tpl: dict, data_json: str) -> 
                           '<div class="panel-tint"><strong>Research not run yet.</strong> '
                           "When it runs, this page gains three main ideas, key points with three supporting and "
                           "three other-angle references each, five readings and a five-course bundle.</div></section>")
-    source_link = (f'<a href="{esc(e["url"])}" target="_blank" rel="noopener">Source</a>' if e["url"] else "")
+    actions = ""
+    if e["url"]:
+        actions += f'<a href="{esc(e["url"])}" target="_blank" rel="noopener">Open course</a>'
+    if e.get("notion_id"):
+        label = "Open in Notion" if e["status"] == "done" else "Finished? Mark it in Notion"
+        actions += f'<a href="https://www.notion.so/{esc(e["notion_id"])}" target="_blank" rel="noopener">{label}</a>'
     mapping = {
         "title": f"{e['topic']} - Phoebe learns",
         "description": f"Learning entry: {e['topic']}",
         "domain_name": esc(names.get(e["domain"], e["domain"])),
-        "platform": esc(e["platform"]),
+        "platform": esc(re.sub(r"^https?://(www\.|learn\.|app\.)?([^/]+).*$", r"\2", e["url"]) if e["platform"] == "Other" and e["url"] else e["platform"]),
         "status_chip": status_chip(e["status"]),
         "rating": rating_html(e),
         "topic": esc(e["topic"]),
         "dates": esc(date_line(e)),
-        "source_link": source_link,
+        "actions": actions,
         "tag_chips": "".join(chip(t, "tag") for t in e["tags"]),
         "ideas_block": ideas_block,
         "notes_html": md_to_html(e["_notes"]),
@@ -587,6 +538,16 @@ def render_entry(e: dict, names: dict, base: str, tpl: dict, data_json: str) -> 
         "data_json": data_json,
     }
     return page(base, tpl, "../../", mapping)
+
+
+# ---------------------------------------------------------------- homepage ----
+def home_payload(public: list[dict], domains: list[dict], game: dict) -> dict:
+    """Only what the homepage draws, with short keys: the full export stays in data.json."""
+    rows = [{"id": e["id"], "t": e["topic"], "d": e["domain"], "p": e["platform"], "s": e["status"], "u": e["url"],
+             "e": e.get("end_date"), "st": e.get("start_date"), "c": e["created"], "n": e.get("notion_id"),
+             "g": e.get("rating") or 1, "r": e["research_status"] == "full"} for e in public]
+    keep = ("xp", "level", "rank", "next_rank", "xp_to_next", "rule", "done")
+    return {"generated": TODAY, "domains": domains, "entries": rows, "game": {k: game[k] for k in keep}}
 
 
 # -------------------------------------------------------------------- main ----
@@ -617,19 +578,11 @@ def main() -> int:
 
     done = sum(1 for e in entries if e["status"] == "done")
     (REPO / "index.html").write_text(page(base, tpl_index, "", {
-        "title": "Phoebe learns - learning DB",
-        "description": "Phoebe Fu's learning knowledge base: every course or notes file, tidied, researched and mapped.",
-        "done_count": done, "total": len(entries), "in_progress_count": game["in_progress"],
-        "level": game["level"], "rank": game["rank"], "xp": f"{game['xp']:,}",
-        "xp_raw": game["xp"], "bar_pct": game["bar_pct"],
-        "next_line": (f"{game['xp_to_next']:,} XP to {game['next_rank']}" if game["next_rank"]
-                      else "Top rank reached"),
-        "next_threshold": f"{game['next_threshold']:,}" if game["next_threshold"] else "",
-        "next_level": game["next_level"] or "",
-        "floor": f"{game['floor']:,}",
-        "scale_right": (f"Level {game['next_level']} at {game['next_threshold']:,} XP" if game["next_rank"] else "Top rank"),
-        "max_class": "" if game["next_rank"] else "lv-max",
-        "active_db": "active", "active_net": "", "generated": TODAY, "data_json": data_json,
+        "title": "Phoebe learns",
+        "description": "Phoebe Fu's learning knowledge base: one small step a day, every course in one place.",
+        "done_count": done, "total": len(entries),
+        "active_db": "active", "active_net": "", "generated": TODAY,
+        "data_json": inline_json(home_payload(public, domains, game)),
     }), encoding="utf-8"); pages += 1
 
     (REPO / "network.html").write_text(page(base, tpl_net, "", {

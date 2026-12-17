@@ -130,8 +130,7 @@ milestones at 1, 5, 10, 25, 50 and 100 courses done. The most recently earned ba
 carries the peach accent.
 
 The homepage's add box opens the "Add a course" issue form with the link filled in
-(see "Notion sync"). The boss cards still build commands for the `learning-buddy` skill
-(`learning buddy start <id>`, `mark <id> done`) and copy them to the clipboard.
+(see "Notion sync").
 
 ## Notion sync
 
