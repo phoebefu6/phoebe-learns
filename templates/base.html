@@ -78,7 +78,7 @@ footer.site{padding:36px 0 56px;border-top:1px solid var(--hair);font-size:13px;
 .rise.d1{animation-delay:.05s}.rise.d2{animation-delay:.18s}.rise.d3{animation-delay:.32s}.rise.d4{animation-delay:.46s}
 @keyframes rise{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none}*{transition:none!important}}
-@media (max-width:600px){:root{--gutter:16px}section.block{padding:36px 0}}
+@media (max-width:600px){nav.site{gap:10px}nav.site li:last-child{display:none}nav.site ul{gap:16px}nav.site .mark{font-size:15px}nav.site a{font-size:13.5px;white-space:nowrap}:root{--gutter:16px}section.block{padding:36px 0}}
 </style>
 <style>{{page_css}}</style>
 </head>
@@ -89,16 +89,16 @@ footer.site{padding:36px 0 56px;border-top:1px solid var(--hair);font-size:13px;
 <nav class="site" aria-label="Site">
   <a class="mark" href="{{root}}index.html">Phoebe learns</a>
   <ul>
-    <li><a href="{{root}}index.html" class="{{active_db}}">Learning DB</a></li>
-    <li><a href="{{root}}index.html#find" onclick="setTimeout(function(){var q=document.getElementById('q');if(q)q.focus();},50)">Search</a></li>
+    <li><a href="{{root}}index.html" class="{{active_db}}">Today</a></li>
+    <li><a href="{{root}}index.html#find" onclick="setTimeout(function(){var q=document.getElementById('q');if(q)q.focus();},50)">All courses</a></li>
     <li><a href="{{root}}network.html" class="{{active_net}}">Network</a></li>
     <li><a href="https://github.com/phoebefu6/phoebe-learns">GitHub</a></li>
   </ul>
 </nav>
 {{content}}
 <footer class="site">
-  <span>Built with build.py. Entries are JSON + Markdown in the repo.</span>
-  <span><a href="https://github.com/phoebefu6/phoebe-learns">github.com/phoebefu6/phoebe-learns</a> &middot; generated {{generated}}</span>
+  <span>Courses come from Notion every morning.</span>
+  <span><a href="https://github.com/phoebefu6/phoebe-learns">github.com/phoebefu6/phoebe-learns</a> &middot; updated {{generated}}</span>
 </footer>
 </div>
 <script type="application/json" id="data">{{data_json}}</script>

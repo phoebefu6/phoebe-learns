@@ -3,8 +3,8 @@
 
     NOTION_TOKEN=... python3 scripts/daily_pick.py [--date 2026-10-14] [--dry-run]
 
-Run each morning by .github/workflows/notion.yml. The Learning Dashboard page in
-Notion shows the ticked course. How the pick is made:
+Run each morning by .github/workflows/notion.yml. Any Notion view
+filtered on Today's pick shows the ticked course (the homepage does not use it). How the pick is made:
 
 - Candidates are courses In progress or Not started that have a URL (never
   Done, never a "(duplicate?)" row, never a course you cannot open).
