@@ -6,9 +6,9 @@
   "source_type": "course",
   "url": "https://www.insead.edu/executive-education/open-online-programmes/transform-business-ai",
   "tags": [],
-  "status": "to-do",
+  "status": "done",
   "start_date": null,
-  "end_date": null,
+  "end_date": "2026-11-28",
   "supporting_doc": "notes.md",
   "main_ideas": [],
   "key_points": [],
@@ -17,7 +17,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2026-09-22",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "rating": 1,
   "notion_id": "3e3f64f699d9806fb32fd7f6207809d4"
 }
