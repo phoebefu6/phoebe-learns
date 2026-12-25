@@ -30,7 +30,7 @@ PLATFORMS = {"Coursera Plus", "365 Data Science", "DataCamp", "Udemy",
              "LinkedIn Learning", "Anthropic", "Google", "AWS", "NVIDIA", "Microsoft",
              "IBM", "Databricks", "YouTube", "得到", "路飞学城",
              "百职帮", "微信频道", "Brilliant", "AlgoExpert", "INSEAD",
-             "NetEase", "小鹅通"}
+             "NetEase", "小鹅通", "早安英文", "Channel"}
 SOURCE_TYPES = {"course", "notes"}
 STATUSES = {"to-do", "in-progress", "done"}
 RESEARCH_STATUSES = {"full", "none"}
