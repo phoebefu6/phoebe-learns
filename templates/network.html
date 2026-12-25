@@ -14,6 +14,7 @@
 #graph{display:block;width:100%;height:760px;background:var(--paper)}
 #graph text{font-family:var(--body);font-size:12px;font-weight:500;fill:var(--ink);pointer-events:none;opacity:0;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
 #graph .node{cursor:pointer}
+.chip .sw{width:9px;height:9px;border-radius:50%;flex:none;box-shadow:0 0 0 1px #fff}
 #graph .node.show text,#graph .node.selected text{opacity:1}
 #graph .link{stroke:#9A93AD;stroke-opacity:.55;stroke-width:1}
 #graph .node.dim{opacity:.18}#graph .link.dim{stroke-opacity:.1}
@@ -45,14 +46,16 @@
 <div class="legend-wrap rise d4">
 <svg id="legend" viewBox="0 0 680 56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Legend: entry, course and reference dots; a line means the two are linked">
   <text class="k" x="0" y="12">Legend</text>
-  <circle cx="22" cy="36" r="7" fill="#9333EA" stroke="#FFFFFF" stroke-width="1.5"/>
-  <text x="38" y="40">entry</text>
-  <circle cx="106" cy="36" r="6" fill="#FDBA74" stroke="#FFFFFF" stroke-width="1.5"/>
-  <text x="120" y="40">course</text>
-  <circle cx="194" cy="36" r="5" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.2"/>
-  <text x="208" y="40">reference</text>
-  <line x1="296" y1="36" x2="330" y2="36" stroke="#9A93AD" stroke-opacity=".8" stroke-width="1.2"/>
-  <text x="340" y="40">linked: shared reading, course or 2+ tags</text>
+  <circle cx="12" cy="36" r="6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="24" cy="36" r="6" fill="#9333EA" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="36" cy="36" r="6" fill="#EC4899" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="50" y="40">entry, coloured by domain</text>
+  <circle cx="226" cy="36" r="6" fill="#FDBA74" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="240" y="40">course</text>
+  <circle cx="306" cy="36" r="5" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.2"/>
+  <text x="320" y="40">reference</text>
+  <line x1="400" y1="36" x2="430" y2="36" stroke="#9A93AD" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="440" y="40">linked: reading, course or 2+ tags</text>
 </svg>
 </div>
 <div class="graph-wrap rise d4" id="graph-wrap">
@@ -96,12 +99,22 @@
     svg.transition().duration(reduce ? 0 : 400).call(zoom.transform, home);
   });
 
+  // Domain colours: six cool families, one shade per domain. The filter chips are the key.
+  var DOMAIN_COLOR = {
+    data: '#1D4ED8', ds: '#3B82F6', deng: '#60A5FA', dsec: '#0EA5E9', gov: '#7DD3FC',
+    ai: '#9333EA', aiap: '#6D28D9', emrg: '#C084FC',
+    ship: '#0F766E', prog: '#14B8A6', sys: '#5EEAD4', docs: '#2DD4BF',
+    lead: '#BE185D', biz: '#EC4899', fin: '#F472B6', mkt: '#F9A8D4', career: '#9D174D',
+    comm: '#4338CA', viz: '#6366F1', teach: '#818CF8', lang: '#A5B4FC',
+    think: '#475569', prod: '#64748B', move: '#94A3B8'
+  };
+  function colorOf(id) { return DOMAIN_COLOR[id] || '#9333EA'; }
   // Domain chips: OR within the group, empty = all.
   var active = [];
   var chipBox = document.getElementById('domain-chips');
   var domainsPresent = domains.filter(function (d) { return entryNodes.some(function (n) { return n.domain === d.id; }); });
   chipBox.innerHTML = domainsPresent.map(function (d) {
-    return '<button class="chip" type="button" data-domain="' + esc(d.id) + '" aria-pressed="false">' + esc(d.name) + '</button>';
+    return '<button class="chip" type="button" data-domain="' + esc(d.id) + '" aria-pressed="false"><span class="sw" style="background:' + colorOf(d.id) + '"></span>' + esc(d.name) + '</button>';
   }).join('');
   chipBox.addEventListener('click', function (ev) {
     var b = ev.target.closest('button.chip'); if (!b) return;
@@ -147,7 +160,7 @@
       var g = d3.select(this), r = radius(n);
       if (n.type === 'course') g.append('circle').attr('r', r).attr('fill', '#FDBA74').attr('stroke', '#FFFFFF').attr('stroke-width', 1.5);
       else if (n.type === 'reference') g.append('circle').attr('r', r).attr('fill', '#F3E8FF').attr('stroke', '#9333EA').attr('stroke-width', 1);
-      else g.append('circle').attr('r', r).attr('fill', '#9333EA').attr('stroke', '#FFFFFF').attr('stroke-width', 1.5);
+      else g.append('circle').attr('r', r).attr('fill', colorOf(n.domain)).attr('stroke', '#FFFFFF').attr('stroke-width', 1.5);
       g.append('text').attr('dy', '0.35em').text(n.label.length > 48 ? n.label.slice(0, 46) + '...' : n.label);
     });
     enter.append('title').text(function (n) { return n.label; });
