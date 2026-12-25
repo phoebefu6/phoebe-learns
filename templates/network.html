@@ -11,18 +11,12 @@
 #legend text{font-family:var(--body);font-size:11.5px;fill:var(--ink)}
 #legend .k{font-family:var(--body);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;fill:var(--muted)}
 .graph-wrap{position:relative;border:1px solid var(--hair);border-radius:2px;margin:10px 0 48px;background:var(--paper)}
-#graph{display:block;width:100%;height:800px;background:var(--paper)}
-#graph text{font-family:var(--body);font-size:11px;fill:var(--ink);pointer-events:none}
+#graph{display:block;width:100%;height:760px;background:var(--paper)}
+#graph text{font-family:var(--body);font-size:12px;font-weight:500;fill:var(--ink);pointer-events:none;opacity:0;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
 #graph .node{cursor:pointer}
-#graph .node.entry text{font-weight:500}
-#graph .node.course text,#graph .node.reference text{opacity:0;font-size:10px}
-#graph .node.course.show text,#graph .node.reference.show text{opacity:1}
-#graph .node.entry.nolabel text{opacity:0}
-#graph .node.entry.nolabel.show text,#graph .node.entry.nolabel.selected text{opacity:1}
-#graph .link.course{stroke:var(--ink);stroke-width:1;stroke-opacity:.5}
-#graph .link.reference{stroke:var(--hair);stroke-width:1}
-#graph .link.tags{stroke:var(--plum);stroke-width:1;stroke-dasharray:4 3}
-#graph .node.dim,#graph .link.dim{opacity:.15}
+#graph .node.show text,#graph .node.selected text{opacity:1}
+#graph .link{stroke:#9A93AD;stroke-opacity:.55;stroke-width:1}
+#graph .node.dim{opacity:.18}#graph .link.dim{stroke-opacity:.1}
 #graph .node.selected circle,#graph .node.selected rect{stroke:var(--ink);stroke-width:2}
 #panel{position:absolute;top:14px;right:14px;width:300px;max-width:calc(100% - 28px);background:var(--paper);border:1px solid var(--hair);border-top:3px solid var(--plum);border-radius:2px;padding:14px 16px 16px;font-size:13.5px}
 #panel.hidden{display:none}
@@ -40,8 +34,8 @@
 <!-- @content -->
 <header class="net-head">
   <p class="kicker rise d1">Knowledge network</p>
-  <h1 class="rise d2">Entries that share readings, courses or tags pull toward each other.</h1>
-  <p class="lede rise d3">Each learning entry links to the courses it bundles and the references behind its key points. Hover to see a neighbourhood, click a node for details, drag to rearrange.</p>
+  <h1 class="rise d2">Courses that share readings or tags cluster together.</h1>
+  <p class="lede rise d3">Each learning entry links to the courses it bundles and the references behind its key points. Each dot is one thing. Linked dots form a cluster, unlinked ones float on their own. Hover for the name, click for details, drag to rearrange, scroll to zoom.</p>
 </header>
 <div class="net-controls rise d3" aria-label="Filters">
   <span class="kicker">Domain</span>
@@ -49,20 +43,16 @@
   <div class="right"><span class="showing num" id="showing"></span><button class="btn" type="button" id="reset">Reset view</button></div>
 </div>
 <div class="legend-wrap rise d4">
-<svg id="legend" viewBox="0 0 680 56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Legend: entry, course and reference nodes; course, reference and shared-tag edges">
+<svg id="legend" viewBox="0 0 680 56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Legend: entry, course and reference dots; a line means the two are linked">
   <text class="k" x="0" y="12">Legend</text>
-  <path d="M14 36 c 0 -6 5 -10 10 -10 c 6 0 10 5 9 10 c 0 6 -5 10 -10 10 c -5 0 -10 -4 -9 -10 z" fill="#9333EA" stroke="#2A1B3D" stroke-width="1.2"/>
-  <text x="42" y="40">entry</text>
-  <path d="M100 30 l 12 -1 l 1 12 l -12 1 z" fill="#FDBA74" stroke="#2A1B3D" stroke-width="1.2"/>
-  <text x="122" y="40">course</text>
-  <path d="M188 36 c 0 -3 2 -5 5 -5 c 3 0 5 2 5 5 c 0 3 -2 5 -5 5 c -3 0 -5 -2 -5 -5 z" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.2"/>
-  <text x="204" y="40">reference</text>
-  <path d="M290 36 c 10 -2 20 1 30 0" fill="none" stroke="#2A1B3D" stroke-width="1.2" stroke-opacity=".6"/>
-  <text x="328" y="40">entry to course</text>
-  <path d="M440 36 c 10 1 20 -2 30 0" fill="none" stroke="#EAE8F0" stroke-width="2"/>
-  <text x="478" y="40">entry to reference</text>
-  <path d="M598 36 c 10 -1 20 2 30 0" fill="none" stroke="#9333EA" stroke-width="1.2" stroke-dasharray="4 3"/>
-  <text x="636" y="40">2+ tags</text>
+  <circle cx="22" cy="36" r="7" fill="#9333EA" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="38" y="40">entry</text>
+  <circle cx="106" cy="36" r="6" fill="#FDBA74" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="120" y="40">course</text>
+  <circle cx="194" cy="36" r="5" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.2"/>
+  <text x="208" y="40">reference</text>
+  <line x1="296" y1="36" x2="330" y2="36" stroke="#9A93AD" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="340" y="40">linked: shared reading, course or 2+ tags</text>
 </svg>
 </div>
 <div class="graph-wrap rise d4" id="graph-wrap">
@@ -93,15 +83,17 @@
   }
 
   var W = Math.max(320, svgEl.clientWidth || wrap.clientWidth || 960);
-  var H = svgEl.clientHeight || 800;
-  var svg = d3.select(svgEl).attr('viewBox', [0, 0, W, H].join(' '));
+  var H = svgEl.clientHeight || 760;
+  // Origin at the centre, as in the d3 disjoint force-directed graph.
+  var svg = d3.select(svgEl).attr('viewBox', [-W / 2, -H / 2, W, H].join(' '));
   var root = svg.append('g').attr('class', 'root');
   var linkLayer = root.append('g').attr('class', 'links');
   var nodeLayer = root.append('g').attr('class', 'nodes');
-  var zoom = d3.zoom().scaleExtent([0.4, 4]).on('zoom', function (ev) { root.attr('transform', ev.transform); });
+  var home = d3.zoomIdentity;
+  var zoom = d3.zoom().scaleExtent([0.3, 6]).on('zoom', function (ev) { root.attr('transform', ev.transform); });
   svg.call(zoom).on('dblclick.zoom', null);
   document.getElementById('reset').addEventListener('click', function () {
-    svg.transition().duration(reduce ? 0 : 400).call(zoom.transform, d3.zoomIdentity);
+    svg.transition().duration(reduce ? 0 : 400).call(zoom.transform, home);
   });
 
   // Domain chips: OR within the group, empty = all.
@@ -123,9 +115,9 @@
   });
 
   function radius(n) {
-    if (n.type === 'entry') return Math.max(8, Math.min(16, 8 + (n.degree || 0) * 0.5));
-    if (n.type === 'course') return 7;
-    return 5;
+    if (n.type === 'entry') return Math.max(5, Math.min(11, 5 + (n.degree || 0) * 0.4));
+    if (n.type === 'course') return 5;
+    return 4;
   }
   var simulation = null, nodeSel = null, linkSel = null, selectedId = null;
 
@@ -153,13 +145,12 @@
     var enter = nodeSel.enter().append('g').attr('class', function (n) { return 'node ' + n.type; }).attr('tabindex', 0).attr('role', 'button');
     enter.each(function (n) {
       var g = d3.select(this), r = radius(n);
-      if (n.type === 'course') g.append('rect').attr('x', -6).attr('y', -6).attr('width', 12).attr('height', 12).attr('fill', '#FDBA74').attr('stroke', '#2A1B3D').attr('stroke-width', 1);
-      else if (n.type === 'reference') g.append('circle').attr('r', 5).attr('fill', '#F3E8FF').attr('stroke', '#9333EA').attr('stroke-width', 1);
-      else g.append('circle').attr('r', r).attr('fill', '#9333EA').attr('stroke', '#FFFFFF').attr('stroke-width', 1);
-      g.append('text').attr('text-anchor', 'middle').attr('dy', r + 13).text(n.label.length > 34 ? n.label.slice(0, 32) + '...' : n.label);
+      if (n.type === 'course') g.append('circle').attr('r', r).attr('fill', '#FDBA74').attr('stroke', '#FFFFFF').attr('stroke-width', 1.5);
+      else if (n.type === 'reference') g.append('circle').attr('r', r).attr('fill', '#F3E8FF').attr('stroke', '#9333EA').attr('stroke-width', 1);
+      else g.append('circle').attr('r', r).attr('fill', '#9333EA').attr('stroke', '#FFFFFF').attr('stroke-width', 1.5);
+      g.append('text').attr('dy', '0.35em').text(n.label.length > 48 ? n.label.slice(0, 46) + '...' : n.label);
     });
     enter.append('title').text(function (n) { return n.label; });
-    enter.each(function (n) { try { n._lw = this.querySelector('text').getBBox().width; } catch (e) { n._lw = 0; } });
     nodeSel = enter.merge(nodeSel);
     nodeSel.attr('aria-label', function (n) { return n.type + ': ' + n.label; });
 
@@ -168,100 +159,57 @@
       .on('click', function (ev, n) { ev.stopPropagation(); select(n, neighbours); })
       .on('keydown', function (ev, n) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(n, neighbours); } })
       .call(d3.drag()
-        .on('start', function (ev, n) { if (!ev.active) simulation.alphaTarget(0.2).restart(); n.fx = n.x; n.fy = n.y; })
+        .on('start', function (ev, n) { if (!ev.active) simulation.alphaTarget(0.3).restart(); n.fx = n.x; n.fy = n.y; })
         .on('drag', function (ev, n) { n.fx = ev.x; n.fy = ev.y; })
         .on('end', function (ev, n) { if (!ev.active) simulation.alphaTarget(0); n.fx = null; n.fy = null; }));
 
     if (simulation) simulation.stop();
-    var pad = 24;
+    function ticked() {
+      linkSel.attr('x1', function (l) { return l.source.x; }).attr('y1', function (l) { return l.source.y; })
+        .attr('x2', function (l) { return l.target.x; }).attr('y2', function (l) { return l.target.y; });
+      nodeSel.attr('transform', function (n) { return 'translate(' + n.x + ',' + n.y + ')'; });
+    }
+    // Disjoint force-directed graph: forceX and forceY (not forceCenter) hold every
+    // separate cluster and every lone dot in view instead of letting them drift off.
     simulation = d3.forceSimulation(nodes)
-      .force('link', d3.forceLink(links).id(function (n) { return n.id; })
-        .distance(function (l) { return l.type === 'tags' ? 120 : (l.type === 'course' ? 70 : 52); })
-        .strength(function (l) { return l.type === 'tags' ? 0.15 : 0.5; }))
-      .force('charge', d3.forceManyBody().strength(function (n) { return n.type === 'entry' ? -70 : -25; }).distanceMax(200))
-      .force('collide', d3.forceCollide().radius(function (n) { return radius(n) + (n.type === 'entry' ? 36 : 4); }).iterations(3))
-      .force('x', d3.forceX(W / 2).strength(0.07))
-      .force('y', d3.forceY(H / 2).strength(0.1))
-      .alphaDecay(0.05)
-      .velocityDecay(0.4)
-      .on('end', placeLabels)
-      .on('tick', function () {
-        nodes.forEach(function (n) {
-          var r = radius(n) + pad, rx = Math.max(r, (n._lw || 0) / 2 + 8);
-          n.x = Math.max(rx, Math.min(W - rx, n.x));
-          n.y = Math.max(r, Math.min(H - r, n.y));
-        });
-        linkSel.attr('x1', function (l) { return l.source.x; }).attr('y1', function (l) { return l.source.y; })
-          .attr('x2', function (l) { return l.target.x; }).attr('y2', function (l) { return l.target.y; });
-        nodeSel.attr('transform', function (n) { return 'translate(' + n.x + ',' + n.y + ')'; });
-      });
-    // Settle synchronously so the first paint is the composed frame (no dependence on frame rate).
+      .force('link', d3.forceLink(links).id(function (n) { return n.id; }))
+      .force('charge', d3.forceManyBody())
+      .force('collide', d3.forceCollide().radius(function (n) { return radius(n) + 1.5; }))
+      .force('x', d3.forceX())
+      .force('y', d3.forceY())
+      .on('tick', ticked);
+    // Settle before the first paint, then fit the whole graph into the frame.
     simulation.stop();
-    simulation.tick(220);
-    simulation.on('tick')();
-    placeLabels();
+    simulation.tick(300);
+    ticked();
     simulation.alpha(0);
+    fit(nodes);
     if (selectedId && !keep[selectedId]) { selectedId = null; panel.classList.add('hidden'); }
     unfocus();
   }
 
-  // After the layout settles, place every entry label greedily: most-connected entries first,
-  // eight candidate slots around the node (below, above, right, left, four corners), first slot
-  // that clears every node shape, every label already placed and the svg edge wins. An entry
-  // whose eight slots all collide gets no resting label; it shows on hover/focus instead.
-  function placeLabels() {
-    if (!nodeSel) return;
-    var shapes = [], items = [], pad = 2;
-    nodeSel.each(function (n) {
-      var r = n.type === 'course' ? 6 : radius(n), g = d3.select(this);
-      shapes.push({ n: n, l: n.x - r, r: n.x + r, t: n.y - r, b: n.y + r });
-      if (n.type !== 'entry') return;
-      var t = g.select('text');
-      t.attr('text-anchor', 'middle').attr('x', 0).attr('dy', r + 13);
-      var bb; try { bb = this.querySelector('text').getBBox(); } catch (e) { bb = { y: 0, width: n._lw || 0, height: 13 }; }
-      // ascent = baseline minus painted top, so any wanted box top maps to an exact dy.
-      items.push({ n: n, g: g, t: t, r: r, w: bb.width, h: bb.height || 13, asc: (r + 13) - bb.y });
-    });
-    items.sort(function (a, b) { return (b.n.degree || 0) - (a.n.degree || 0) || a.n.y - b.n.y; });
-    function hits(a, b) { return a.l < b.r + pad && b.l < a.r + pad && a.t < b.b + pad && b.t < a.b + pad; }
-    function slots(it) {
-      var r = it.r + 3, w = it.w, h = it.h, x = it.n.x, y = it.n.y, d = (it.r + 3) * 0.75;
-      return [
-        { a: 'middle', x: 0, top: y + r, left: x - w / 2 },
-        { a: 'middle', x: 0, top: y - r - h, left: x - w / 2 },
-        { a: 'start', x: r, top: y - h / 2, left: x + r },
-        { a: 'end', x: -r, top: y - h / 2, left: x - r - w },
-        { a: 'start', x: d, top: y + d, left: x + d },
-        { a: 'end', x: -d, top: y + d, left: x - d - w },
-        { a: 'start', x: d, top: y - d - h, left: x + d },
-        { a: 'end', x: -d, top: y - d - h, left: x - d - w }
-      ];
-    }
-    var placed = [];
-    items.forEach(function (it) {
-      var chosen = null, cands = slots(it);
-      for (var i = 0; i < cands.length && !chosen; i++) {
-        var c = cands[i], box = { l: c.left, r: c.left + it.w, t: c.top, b: c.top + it.h };
-        if (box.l < 0 || box.t < 0 || box.r > W || box.b > H) continue;
-        var ok = true;
-        for (var j = 0; j < placed.length && ok; j++) if (hits(box, placed[j])) ok = false;
-        for (var k = 0; k < shapes.length && ok; k++) if (shapes[k].n !== it.n && hits(box, shapes[k])) ok = false;
-        if (ok) chosen = { c: c, box: box };
-      }
-      if (chosen) {
-        placed.push(chosen.box);
-        it.t.attr('text-anchor', chosen.c.a).attr('x', chosen.c.x).attr('dy', chosen.box.t - it.n.y + it.asc);
-        it.g.classed('nolabel', false);
-      } else {
-        it.g.classed('nolabel', true);
-      }
-    });
+  // Scale and centre so every dot sits inside the frame with a margin.
+  function fit(nodes) {
+    var x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    nodes.forEach(function (n) { var r = radius(n); x0 = Math.min(x0, n.x - r); x1 = Math.max(x1, n.x + r); y0 = Math.min(y0, n.y - r); y1 = Math.max(y1, n.y + r); });
+    if (!isFinite(x0)) return;
+    var m = 28, k = Math.min((W - 2 * m) / Math.max(1, x1 - x0), (H - 2 * m) / Math.max(1, y1 - y0), 2.5);
+    home = d3.zoomIdentity.scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+    svg.call(zoom.transform, home);
+  }
+  // The name goes on the side of the dot that has more room, so it never runs off the frame.
+  function sideLabel(n) {
+    var t = d3.zoomTransform(svgEl), sx = t.applyX(n.x), left = sx > 0, off = radius(n) + 6;
+    nodeSel.filter(function (m) { return m.id === n.id; }).select('text')
+      .attr('text-anchor', left ? 'end' : 'start').attr('x', left ? -off : off);
   }
   function focus(n, neighbours) {
     var near = neighbours[n.id] || {};
+    sideLabel(n);
     nodeSel.classed('dim', function (m) { return m.id !== n.id && !near[m.id]; })
-      .classed('show', function (m) { return m.id === n.id || !!near[m.id]; });
+      .classed('show', function (m) { return m.id === n.id; });
     linkSel.classed('dim', function (l) { return l.source.id !== n.id && l.target.id !== n.id; });
+    nodeSel.filter(function (m) { return m.id === n.id; }).raise();
   }
   function unfocus() {
     nodeSel.classed('dim', false).classed('show', false);
