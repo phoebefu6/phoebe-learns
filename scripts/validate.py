@@ -24,6 +24,9 @@ EXTRA_DOMAINS_FILE = REPO / "domains-extra.json"
 
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# Known platforms, kept for reference only. Notion is the source of truth for the
+# Platform list, so any non-empty name passes: a new option added in Notion must
+# never stop the daily sync (it did on 2026-12-25).
 PLATFORMS = {"Coursera Plus", "365 Data Science", "DataCamp", "Udemy",
              "DeepLearning.AI", "Notion export", "Other",
              # Platforms used in the Notion All Courses database (scripts/notion_lib.py).
@@ -139,8 +142,8 @@ def validate_entry(folder: Path, domain_ids: set[str] | None = None) -> list[str
         errs.append(f"{rel}: topic must be a non-empty string")
     if e["domain"] not in domain_ids:
         errs.append(f"{rel}: domain '{e['domain']}' not in domains.json")
-    if e["platform"] not in PLATFORMS:
-        errs.append(f"{rel}: platform must be one of {sorted(PLATFORMS)}")
+    if not isinstance(e["platform"], str) or not e["platform"].strip():
+        errs.append(f"{rel}: platform must be a non-empty string")
     if e["source_type"] not in SOURCE_TYPES:
         errs.append(f"{rel}: source_type must be course or notes")
     if not isinstance(e["url"], str):
@@ -274,8 +277,8 @@ def validate_entry(folder: Path, domain_ids: set[str] | None = None) -> list[str
         for k in ("title", "url"):
             if not isinstance(c.get(k), str) or not c.get(k):
                 errs.append(f"{where}.{k}: required non-empty string")
-        if c.get("platform") not in PLATFORMS:
-            errs.append(f"{where}.platform: must be one of {sorted(PLATFORMS)}")
+        if not isinstance(c.get("platform"), str) or not c.get("platform").strip():
+            errs.append(f"{where}.platform: must be a non-empty string")
         if c.get("fit") not in FITS:
             errs.append(f"{where}.fit: must be one of {sorted(FITS)}")
         tb = c.get("taught_by_phoebe")
