@@ -4,7 +4,7 @@
   "domain": "mkt",
   "platform": "Udemy",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.udemy.com/",
   "tags": [],
   "status": "to-do",
   "start_date": null,
@@ -17,7 +17,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2024-03-11",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "69aeaffd5dc54dcf94713a0c16a21148"
 }

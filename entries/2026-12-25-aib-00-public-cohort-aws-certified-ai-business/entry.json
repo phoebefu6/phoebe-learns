@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+  "topic": "AIB 00 - Public Cohort: AWS Certified AI Business Strategist (optional instructor-led route)",
+  "domain": "ai",
+  "platform": "AWS",
+  "source_type": "course",
+  "url": "https://skillbuilder.aws/learn/cohorts-studio/public-cohort/D96FCA1J3Q_en-US",
+  "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d981a79a25c50e2beca182"
+}

@@ -4,7 +4,7 @@
   "domain": "think",
   "platform": "得到",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.dedao.cn/",
   "tags": [],
   "status": "to-do",
   "start_date": null,
@@ -17,7 +17,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2022-02-14",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "7fcec72494c84acabade5c957fe1ab4d"
 }

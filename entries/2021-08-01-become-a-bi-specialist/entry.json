@@ -2,9 +2,9 @@
   "id": "2021-08-01-become-a-bi-specialist",
   "topic": "Become a BI Specialist",
   "domain": "data",
-  "platform": "365 Data Science",
+  "platform": "LinkedIn Learning",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
   "tags": [
     "bi"
   ],
@@ -19,7 +19,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2021-08-01",
-  "updated": "2026-10-13",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "66ede135a1014095bf0198fba2c95071",
   "end_date_unknown": true

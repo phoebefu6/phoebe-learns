@@ -4,7 +4,7 @@
   "domain": "prod",
   "platform": "得到",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.dedao.cn/course/detail?id=LZ1RgB0EW3NK0wjsLbXkP7vj68pDeA",
   "tags": [],
   "status": "to-do",
   "start_date": null,
@@ -17,7 +17,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2022-02-16",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "c5c65daeded347889e7187ab46f5efaf"
 }

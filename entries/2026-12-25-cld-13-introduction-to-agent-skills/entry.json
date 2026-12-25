@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-25-cld-13-introduction-to-agent-skills",
+  "topic": "CLD 13 Introduction to agent skills",
+  "domain": "aiap",
+  "platform": "Anthropic",
+  "source_type": "course",
+  "url": "https://academy.claude.com/courses/introduction-to-agent-skills",
+  "tags": [
+    "ai agents",
+    "claude code"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d981219361ce7cd036da6f"
+}

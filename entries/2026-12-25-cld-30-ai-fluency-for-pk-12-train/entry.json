@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-cld-30-ai-fluency-for-pk-12-train",
+  "topic": "CLD 30 AI Fluency for pK-12 Train the Trainer",
+  "domain": "teach",
+  "platform": "Anthropic",
+  "source_type": "course",
+  "url": "https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer",
+  "tags": [
+    "gen ai"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d9811984f4c641b35641cd"
+}

@@ -2,9 +2,9 @@
   "id": "2021-08-19-improve-your-business-analysis-skills",
   "topic": "Improve Your Business Analysis Skills",
   "domain": "data",
-  "platform": "365 Data Science",
+  "platform": "LinkedIn Learning",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
   "tags": [
     "data analysis"
   ],
@@ -19,7 +19,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2021-08-19",
-  "updated": "2026-10-13",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "88a9927e3ef7406c9c59745f3cbbea7e",
   "end_date_unknown": true

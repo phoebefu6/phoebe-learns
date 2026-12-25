@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-25",
  "site": "https://phoebefu6.github.io/phoebe-learns/",
  "domains": [
   {
@@ -100,6 +100,2740 @@
   }
  ],
  "entries": [
+  {
+   "id": "2026-12-25-course-441f64f6-4",
+   "topic": "直播赚钱课",
+   "domain": "biz",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981b7bdacc85d229ae097",
+   "domain_name": "Entrepreneurship & Business",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-course-441f64f6-3",
+   "topic": "12节影评变现课",
+   "domain": "biz",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981a992daf34623a9bb87",
+   "domain_name": "Entrepreneurship & Business",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-course-441f64f6-2",
+   "topic": "不懂房子，25分钟也能学会选到好房",
+   "domain": "fin",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d98176a471dc3b6cab787a",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-course-441f64f6",
+   "topic": "银行不会告诉你的信用卡省钱技巧 巧花钱、赚便宜、薅羊毛",
+   "domain": "fin",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981419722e2f21300c807",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-32-ai-fluency-for-scientists-beta",
+   "topic": "CLD 32 AI Fluency for Scientists (beta)",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-scientists",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9817a8bd2e43a06a083c0",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-31-ai-fluency-for-nonprofits",
+   "topic": "CLD 31 AI Fluency for nonprofits",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-nonprofits",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9810f9e6dfd42cdd13ce3",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-30-ai-fluency-for-pk-12-train",
+   "topic": "CLD 30 AI Fluency for pK-12 Train the Trainer",
+   "domain": "teach",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9811984f4c641b35641cd",
+   "domain_name": "Teaching & Training",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-29-ai-fluency-for-pk-12-educators",
+   "topic": "CLD 29 AI Fluency for pK-12 educators",
+   "domain": "teach",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981a6acbfe6d23d621f65",
+   "domain_name": "Teaching & Training",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-28-ai-fluency-for-students",
+   "topic": "CLD 28 AI Fluency for students",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9812abec4e32c86dd2bbe",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-27-ai-fluency-for-educators",
+   "topic": "CLD 27 AI Fluency for educators",
+   "domain": "teach",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-educators",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981d5b1cee6ba1526bbb2",
+   "domain_name": "Teaching & Training",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-25-ai-fluency-for-creative-work",
+   "topic": "CLD 25 AI Fluency for creative work",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981289f33cf4f34fe0ff0",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-24-ai-fluency-for-small-businesses",
+   "topic": "CLD 24 AI Fluency for small businesses",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981e6bd9fd3d1478cd337",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-23-claude-on-google-cloud",
+   "topic": "CLD 23 Claude on Google Cloud",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai",
+   "tags": [
+    "google cloud",
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9811c9556c7ff27bebcec",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-22-claude-with-amazon-bedrock",
+   "topic": "CLD 22 Claude with Amazon Bedrock",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/claude-with-amazon-bedrock",
+   "tags": [
+    "aws",
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d98134b74ae31ba1914842",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-21-introduction-to-evals",
+   "topic": "CLD 21 Introduction to evals",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/introduction-to-evals",
+   "tags": [
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981569e94e3b9b95a13af",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-20-tool-use-with-the-messages-api",
+   "topic": "CLD 20 Tool use with the Messages API",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+   "tags": [
+    "ai agents",
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981b6bf47cb5f5f96afbf",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-19-building-with-the-claude-api",
+   "topic": "CLD 19 Building with the Claude API",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/building-with-the-claude-api",
+   "tags": [
+    "ai agents",
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981439eb1df58c180b00c",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-18-claude-platform-101",
+   "topic": "CLD 18 Claude Platform 101",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/claude-platform-101",
+   "tags": [
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981b3aa0ed410ad2058a4",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-17-model-context-protocol-advanced-topics",
+   "topic": "CLD 17 Model Context Protocol: Advanced topics",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+   "tags": [
+    "ai agents"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981fdb123c9b919015195",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-16-build-an-mcp-server",
+   "topic": "CLD 16 Build an MCP server",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/build-an-mcp-server",
+   "tags": [
+    "ai agents"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981f397c2e479edfe3f0c",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-15-introduction-to-model-context-protocol",
+   "topic": "CLD 15 Introduction to Model Context Protocol",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+   "tags": [
+    "ai agents"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981cda07ff3b1d83c3daf",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-14-introduction-to-subagents",
+   "topic": "CLD 14 Introduction to subagents",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/introduction-to-subagents",
+   "tags": [
+    "ai agents",
+    "claude code"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9810883a4cc65c378174c",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-13-introduction-to-agent-skills",
+   "topic": "CLD 13 Introduction to agent skills",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/introduction-to-agent-skills",
+   "tags": [
+    "ai agents",
+    "claude code"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981219361ce7cd036da6f",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-12-claude-code-in-action",
+   "topic": "CLD 12 Claude Code in action",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/claude-code-in-action",
+   "tags": [
+    "claude code"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981ebba8ec1060370dfee",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-11-claude-code-101",
+   "topic": "CLD 11 Claude Code 101",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/claude-code-101",
+   "tags": [
+    "claude code"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981e99bfdeb116d4e9bca",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-10-ai-fluency-for-builders",
+   "topic": "CLD 10 AI Fluency for builders",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981748834f00efb2fd151",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-09-the-ai-native-sdlc-playbook",
+   "topic": "CLD 09 The AI-native SDLC playbook",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-native-sdlc-playbook",
+   "tags": [
+    "claude code"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9815f884df5ebb2b19544",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-08-deploying-claude-enterprise-with-confidence-the",
+   "topic": "CLD 08 Deploying Claude Enterprise with confidence: The five decisions that shape your rollout",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
+   "tags": [
+    "ai strategy"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981ecad3acd34dd8afe2a",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-07-building-effective-human-agent-teams-beta",
+   "topic": "CLD 07 Building effective human-agent teams (beta)",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+   "tags": [
+    "ai agents",
+    "ai leadership"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981ce8003dfef589642d6",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-06-introduction-to-claude-tag",
+   "topic": "CLD 06 Introduction to Claude Tag",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/introduction-to-claude-tag",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9819c989dfe7309255b89",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-05-introduction-to-claude-cowork",
+   "topic": "CLD 05 Introduction to Claude Cowork",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9811ea3b9db1d4d67842c",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-04-give-claude-the-right-context",
+   "topic": "CLD 04 Give Claude the right context",
+   "domain": "aiap",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/give-claude-the-right-context",
+   "tags": [
+    "llms",
+    "prompt engineering"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981e081e8ffff9f2a60d5",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-03-ai-capabilities-and-limitations",
+   "topic": "CLD 03 AI capabilities and limitations",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+   "tags": [
+    "llms"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9816cbe39c6deb2b3305a",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-cld-02-ai-fluency-framework-and-foundations",
+   "topic": "CLD 02 AI Fluency: Framework and foundations",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+   "tags": [
+    "gen ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9810ba27ef5649fc05855",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "topic": "AIB 16 - Domain 4 Review: AWS Certified AI Business Strategist (AIB-C01 - English)",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/XHNH9MCSQS/domain-4-review-aws-certified-ai-business-strategist-aibc01--english/3XT8P7WVKA",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "exam prep"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981c0ab5afbd1b3312b35",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "topic": "AIB 15 - Domain 2 Practice: Meeting Simulator: AI Business Strategist (AIB-C01 - English)",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/HMJ98XZZES/domain-2-practice-meeting-simulator-ai-business-strategist-aibc01--english/D4WZ5R5X4T",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "exam prep"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981699074df26935963a5",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "topic": "AIB 14 - Exam Prep Plan: AWS Certified AI Business Strategist (AIB-C01 - English)",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learning-plan/B8J6KKJ45C/exam-prep-plan--aws-certified-ai-business-strategist-aibc01--english/KQ8WMK8CTE",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "exam prep"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981f99630d5be38e94b1d",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "topic": "AIB 11 - AWS AI Business Strategist - Establish Data and Infrastructure Foundations for AI",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/VRHD82888X/aws-ai-business-strategist--establish-data-and-infrastructure-foundations-for-ai/NGPCWUPUNS",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981d8b758d825c42b6216",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "topic": "AIB 10 - AWS AI Business Strategist - Assess Business AI Readiness and Maturity",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/HXAY5UZYCN/aws-ai-business-strategist--assess-business-ai-readiness-and-maturity/RCE8PNA8ZW",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981c495c8c7941449be37",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "topic": "AIB 07 - AWS AI Business Strategist - Responsible AI Principles and Dimensions",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/H2AE8YJYF6/aws-ai-business-strategist--responsible-ai-principles-and-dimensions/VPZ21BHKCP",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "responsible ai"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981558a44e3d1e344baf5",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "topic": "AIB 06 - AWS AI Business Strategist - Position AI for Competitive Advantage",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/5JD48K2DBR/aws-ai-business-strategist--position-ai-for-competitive-advantage/884W32PDTD",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981c58dbecb1d9d99c579",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "topic": "AIB 05 - AWS AI Business Strategist - Measure and Demonstrate AI Business Value",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/BF3T76GEYK/aws-ai-business-strategist--measure-and-demonstrate-ai-business-value/83CC4VVFEA",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d9817f9012fbf03b9bdf09",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "topic": "AIB 01 - AWS AI Business Strategist - Core AI Concepts and Terminology",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/BWXHF6KBGV/aws-ai-business-strategist--core-ai-concepts-and-terminology/1VVDEEFKZK",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d98172a52fd37b71a42ece",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "topic": "AIB 00 - Public Cohort: AWS Certified AI Business Strategist (optional instructor-led route)",
+   "domain": "ai",
+   "platform": "AWS",
+   "source_type": "course",
+   "url": "https://skillbuilder.aws/learn/cohorts-studio/public-cohort/D96FCA1J3Q_en-US",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981a79a25c50e2beca182",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-25-6000",
+   "topic": "网购达人，二十五分钟教你年省6000",
+   "domain": "fin",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "441f64f699d981538c89c22fc4985bcb",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
+   "topic": "Speak Like a Pro: Public Speaking for Professionals",
+   "domain": "comm",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/speak-like-a-pro-public-speaking-for-professionals/",
+   "tags": [
+    "public speaking"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-24",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "440f64f699d9813284fdd996b99448d1",
+   "domain_name": "Communications",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-24-practitioner-certificate-in-personal-data-protection-singapore-wsq",
+   "topic": "Practitioner Certificate in Personal Data Protection (Singapore) (WSQ)",
+   "domain": "gov",
+   "platform": "Other",
+   "source_type": "course",
+   "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/practitioner-certificate-in-personal-data-protection-course-singapore-2020-wsq",
+   "tags": [
+    "certificate",
+    "data governance"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-24",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "440f64f699d981cc8a54dcb0f3bc1205",
+   "domain_name": "Data & AI Governance",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-24-nus-chief-data-and-ai-officer-programme",
+   "topic": "NUS Chief Data and AI Officer Programme",
+   "domain": "lead",
+   "platform": "Other",
+   "source_type": "course",
+   "url": "https://nus.comp.emeritus.org/chief-data-and-ai-officer-programme",
+   "tags": [
+    "ai leadership",
+    "cdaio plan"
+   ],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-24",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "440f64f699d9818fa34bebb599f0c178",
+   "domain_name": "Leadership & Decision-making",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-12-24-data-visualization-for-decision-makers-and-leaders",
+   "topic": "Data Visualization for Decision Makers and Leaders",
+   "domain": "viz",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/",
+   "tags": [
+    "data visualization"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-24",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "440f64f699d98172b0e1c68aeff0ee07",
+   "domain_name": "Visual Thinking & Storytelling",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 150,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-07-06-teaching-ai-fluency",
+   "topic": "Teaching AI Fluency",
+   "domain": "teach",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/teaching-ai-fluency",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-07-06",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "395f64f699d9801285a4e0755152a777",
+   "domain_name": "Teaching & Training",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-06-27-course-38cf64f6",
+   "topic": "吴晓波财富增长课",
+   "domain": "fin",
+   "platform": "Channel",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-06-27",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "38cf64f699d980fc9e0ae73da22320b0",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2026-05-27-claude-101",
+   "topic": "Claude 101",
+   "domain": "ai",
+   "platform": "Anthropic",
+   "source_type": "course",
+   "url": "https://academy.claude.com/courses/claude-101",
+   "tags": [],
+   "status": "in-progress",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-05-27",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "36df64f699d98006b48bed0d032274da",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2025-12-09-e-720",
+   "topic": "小E 720",
+   "domain": "lang",
+   "platform": "小鹅通",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2025-12-09",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "2c4f64f699d980d4a017cab8c9dc80b3",
+   "domain_name": "Languages",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2025-02-11-ai-ethics",
+   "topic": "AI Ethics",
+   "domain": "gov",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/",
+   "tags": [
+    "responsible ai"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2025-02-11",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "197f64f699d980c2b1e2c77c01deda8d",
+   "end_date_unknown": true,
+   "domain_name": "Data & AI Governance",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2025-01-31-course-18cf64f6",
+   "topic": "AI学习圈-得到",
+   "domain": "ai",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2025-01-31",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "18cf64f699d9807490e3cf7ff63975ef",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2024-06-28-research-writing",
+   "topic": "Research Writing",
+   "domain": "comm",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-06-28",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "43388ee1f15e4021a67730c51560770b",
+   "domain_name": "Communications",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2024-06-28-pitch-yourself-learn-to-ignite-curiosity-inspire-action",
+   "topic": "Pitch Yourself! Learn to Ignite Curiosity + Inspire Action",
+   "domain": "comm",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/market-your-message-ignite-curiosity-inspire-action/",
+   "tags": [
+    "presentation",
+    "public speaking"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2023-04-28",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-06-28",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "d63e8b295c5843c3a6afa7dd49d6e56a",
+   "domain_name": "Communications",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2024-03-11-artificial-intelligence-in-digital-marketing-7-courses-in",
+   "topic": "Artificial Intelligence in Digital Marketing: 7 Courses in 1",
+   "domain": "mkt",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-03-11",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "69aeaffd5dc54dcf94713a0c16a21148",
+   "domain_name": "Marketing & Branding",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2024-02-23-course-2351b8cb",
+   "topic": "大师兄英语",
+   "domain": "lang",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-02-23",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "2351b8cb5ca344cca08b17c6aea2a166",
+   "domain_name": "Languages",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2023-11-06-english",
+   "topic": "赵音奇English",
+   "domain": "lang",
+   "platform": "小鹅通",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2023-11-06",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "4333cb71982e48a2baedae04aefbe62f",
+   "domain_name": "Languages",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2022-02-16-course-c5c65dae",
+   "topic": "脱不花-怎样成为高效学习的人",
+   "domain": "prod",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/course/detail?id=LZ1RgB0EW3NK0wjsLbXkP7vj68pDeA",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-02-16",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "c5c65daeded347889e7187ab46f5efaf",
+   "domain_name": "Productivity & Knowledge Systems",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2022-02-15-course-c54e42bf",
+   "topic": "增长思维30讲",
+   "domain": "think",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/course/detail?id=D75xge6dAqWVpPasOOVYRzmGO14jPZ",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-02-15",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "c54e42bf65b04fc282c18bb96e015c3a",
+   "domain_name": "Thinking & Reasoning",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2022-02-14-course-b7bcd0ed",
+   "topic": "万维钢-精英日课",
+   "domain": "think",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/course/detail?id=93N5e6Rya4ZJjQYsQgVOmGApwlo08D",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-02-14",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "b7bcd0ede3e84568aa639e0c64e0c6db",
+   "domain_name": "Thinking & Reasoning",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2022-02-14-course-7fcec724",
+   "topic": "马徐骏·世界名刊速读",
+   "domain": "think",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-02-14",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "7fcec72494c84acabade5c957fe1ab4d",
+   "domain_name": "Thinking & Reasoning",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2022-01-17-bi-sql",
+   "topic": "网易 数据分析 (BI + SQL)",
+   "domain": "data",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [
+    "bi",
+    "data analysis",
+    "sql"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2024-07-21",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-01-17",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "857ed399180c43a683e6aa5fa52a34ab",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
+   "topic": "Artificial Intelligence and the Future of Work (2021)",
+   "domain": "aiap",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/the-rise-of-artificial-intelligence-at-work-in-2019-beyond/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-12-20",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "5c01b58a565f429c85b5764a4762fd6d",
+   "end_date_unknown": true,
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
+   "topic": "Advanced Artificial Intelligence in App Creation (2021)",
+   "domain": "aiap",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/advanced-artificial-intelligence-in-app-creation/",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-12-20",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "581cbed9834544d9923a87f952858b3b",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
+   "topic": "Ace your career with the Power of Artificial Intelligence",
+   "domain": "aiap",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/ace-your-career-with-the-power-of-artificial-intelligence/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-12-19",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "477bc48c213b48078b0e68269b00c9b1",
+   "end_date_unknown": true,
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-11-03-course-2a36b3ac",
+   "topic": "薛兆丰经济学",
+   "domain": "fin",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/course/detail?id=eN7ndm2ploEVb1aH9GKA48zLBYG1vq",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-11-03",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "2a36b3ac84a541b381e85b43e5c0ead2",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2021-10-26-data-analytics",
+   "topic": "Data Analytics",
+   "domain": "data",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/",
+   "tags": [
+    "data analysis"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-10-26",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "217e0e98d0be470cb1c24a2a1a1790f2",
+   "end_date_unknown": true,
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-10-20-morning-english",
+   "topic": "Morning English",
+   "domain": "lang",
+   "platform": "早安英文",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-10-20",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "af9ff5c77f1648fd8c8b973ecd7ca231",
+   "domain_name": "Languages",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
+  {
+   "id": "2021-08-19-improve-your-business-analysis-skills",
+   "topic": "Improve Your Business Analysis Skills",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
+   "tags": [
+    "data analysis"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-08-19",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "88a9927e3ef7406c9c59745f3cbbea7e",
+   "end_date_unknown": true,
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-08-01-become-a-bi-specialist",
+   "topic": "Become a BI Specialist",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
+   "tags": [
+    "bi"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-08-01",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "66ede135a1014095bf0198fba2c95071",
+   "end_date_unknown": true,
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-07-31-become-a-ba-expert",
+   "topic": "Become a BA Expert",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-analytics-expert",
+   "tags": [
+    "data analysis"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-07-31",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "c321306521f541258603e55f42c59136",
+   "end_date_unknown": true,
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "tags": [
+    "data analysis",
+    "marketing"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-07-28",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "5c7f9af87aa44ee7b444cb850a311852",
+   "end_date_unknown": true,
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-07-18-course-0fded5ed",
+   "topic": "香帅北大金融学课",
+   "domain": "fin",
+   "platform": "得到",
+   "source_type": "course",
+   "url": "https://www.dedao.cn/course/detail?id=OY8PNZj5EavJq1aHpPJn1eqGDdlgw7",
+   "tags": [],
+   "status": "to-do",
+   "start_date": null,
+   "end_date": null,
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-07-18",
+   "updated": "2026-12-25",
+   "rating": 1,
+   "notion_id": "0fded5ede88e473fb7b03fba10787e6e",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 0,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 150,
+    "hp_hours": 1.5,
+    "pre_season": false
+   }
+  },
   {
    "id": "2026-09-22-transforming-your-business-with-ai-insead",
    "topic": "Transforming Your Business with AI - Insead",
@@ -208,40 +2942,6 @@
     "reward_xp": 0,
     "hp_hours": 0.0,
     "pre_season": true
-   }
-  },
-  {
-   "id": "2026-06-27-course-38cf64f6",
-   "topic": "吴晓波财富增长课",
-   "domain": "fin",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-06-27",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "38cf64f699d980fc9e0ae73da22320b0",
-   "domain_name": "Finance & Economics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
    }
   },
   {
@@ -857,40 +3557,6 @@
    }
   },
   {
-   "id": "2025-01-31-course-18cf64f6",
-   "topic": "AI学习圈-得到",
-   "domain": "ai",
-   "platform": "得到",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2025-01-31",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "18cf64f699d9807490e3cf7ff63975ef",
-   "domain_name": "AI & LLMs",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2024-07-11-intro-to-artificial-general-intelligence-agi-future-of",
    "topic": "Intro to Artificial General Intelligence (AGI): Future of AI",
    "domain": "ai",
@@ -959,40 +3625,6 @@
    }
   },
   {
-   "id": "2024-06-28-research-writing",
-   "topic": "Research Writing",
-   "domain": "comm",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-06-28",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "43388ee1f15e4021a67730c51560770b",
-   "domain_name": "Communications",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2024-06-28-artificial-intelligence-machine-learning-for-business",
    "topic": "Artificial Intelligence & Machine Learning for Business",
    "domain": "aiap",
@@ -1015,74 +3647,6 @@
    "rating": 1,
    "notion_id": "d2b09c9a2cc84aefaa5eb43f7ec6fa4a",
    "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2024-06-04-money-banking-and-financial-markets",
-   "topic": "Money, Banking, and Financial Markets",
-   "domain": "fin",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-06-04",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "191f103c88fd485ab406bca8bbde3491",
-   "domain_name": "Finance & Economics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2024-03-30-business-english",
-   "topic": "Business English",
-   "domain": "lang",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-03-30",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "de207cd3ef9745b785248f3fda5a743d",
-   "domain_name": "Languages",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -1129,74 +3693,6 @@
    }
   },
   {
-   "id": "2024-03-11-artificial-intelligence-in-digital-marketing-7-courses-in",
-   "topic": "Artificial Intelligence in Digital Marketing: 7 Courses in 1",
-   "domain": "mkt",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-03-11",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "69aeaffd5dc54dcf94713a0c16a21148",
-   "domain_name": "Marketing & Branding",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2023-09-01-course-b6dc7eb2",
-   "topic": "财商之道",
-   "domain": "fin",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2023-09-01",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "b6dc7eb257ec40d0899d6f69d5a066b0",
-   "domain_name": "Finance & Economics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2023-06-28-mathematics-for-machine-learning-and-data-science-specialization",
    "topic": "Mathematics for Machine Learning and Data Science Specialization",
    "domain": "ds",
@@ -1231,40 +3727,6 @@
    }
   },
   {
-   "id": "2023-06-20-course-ee4ba4be",
-   "topic": "人工智能赋能60讲",
-   "domain": "aiap",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2023-06-20",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "ee4ba4be13094d7da07183a6834df8aa",
-   "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2023-05-17-ai-a-z",
    "topic": "AI A-Z",
    "domain": "ai",
@@ -1287,40 +3749,6 @@
    "rating": 1,
    "notion_id": "dcdcf7a844a741869db43890b5afec08",
    "domain_name": "AI & LLMs",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2023-01-16-technical-writing",
-   "topic": "Technical writing",
-   "domain": "comm",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2023-01-16",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "5930731cb4cb444b9ab95639f768769d",
-   "domain_name": "Communications",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -1437,176 +3865,6 @@
    }
   },
   {
-   "id": "2022-02-19-business-writing",
-   "topic": "Business writing",
-   "domain": "comm",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-02-19",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "0053ea9f8eb24cc599d4ba4ee82f45b6",
-   "domain_name": "Communications",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2022-02-16-course-c5c65dae",
-   "topic": "脱不花-怎样成为高效学习的人",
-   "domain": "prod",
-   "platform": "得到",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-02-16",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "c5c65daeded347889e7187ab46f5efaf",
-   "domain_name": "Productivity & Knowledge Systems",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2022-02-15-course-c54e42bf",
-   "topic": "增长思维30讲",
-   "domain": "think",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-02-15",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "c54e42bf65b04fc282c18bb96e015c3a",
-   "domain_name": "Thinking & Reasoning",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2022-02-14-course-b7bcd0ed",
-   "topic": "万维钢-精英日课",
-   "domain": "think",
-   "platform": "得到",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-02-14",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "b7bcd0ede3e84568aa639e0c64e0c6db",
-   "domain_name": "Thinking & Reasoning",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2022-02-14-course-7fcec724",
-   "topic": "马徐骏·世界名刊速读",
-   "domain": "think",
-   "platform": "得到",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-02-14",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "7fcec72494c84acabade5c957fe1ab4d",
-   "domain_name": "Thinking & Reasoning",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2022-02-06-ibm-data-science",
    "topic": "IBM data science",
    "domain": "ds",
@@ -1630,110 +3888,6 @@
    "notion_id": "4ea92592b49148ccb022b6b409739333",
    "end_date_unknown": true,
    "domain_name": "Data Science",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
-   "topic": "Artificial Intelligence and the Future of Work (2021)",
-   "domain": "aiap",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-12-20",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "5c01b58a565f429c85b5764a4762fd6d",
-   "end_date_unknown": true,
-   "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
-   "topic": "Advanced Artificial Intelligence in App Creation (2021)",
-   "domain": "aiap",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-12-20",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "581cbed9834544d9923a87f952858b3b",
-   "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
-   "topic": "Ace your career with the Power of Artificial Intelligence",
-   "domain": "aiap",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-12-19",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "477bc48c213b48078b0e68269b00c9b1",
-   "end_date_unknown": true,
-   "domain_name": "Applied AI",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -1816,40 +3970,6 @@
    }
   },
   {
-   "id": "2021-11-03-course-2a36b3ac",
-   "topic": "薛兆丰经济学",
-   "domain": "fin",
-   "platform": "得到",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-11-03",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "2a36b3ac84a541b381e85b43e5c0ead2",
-   "domain_name": "Finance & Economics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2021-10-07-the-data-science-course-2021-complete-data-science",
    "topic": "The Data Science Course 2021: Complete Data Science Bootcamp",
    "domain": "ds",
@@ -1906,74 +4026,6 @@
    "updated": "2026-12-16",
    "rating": 1,
    "notion_id": "c1c2f26ec0c845fabdffa653ebe1a427",
-   "domain_name": "Programming & Dev Tools",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2021-07-18-course-0fded5ed",
-   "topic": "香帅北大金融学课",
-   "domain": "fin",
-   "platform": "得到",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-07-18",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "0fded5ede88e473fb7b03fba10787e6e",
-   "domain_name": "Finance & Economics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2021-03-27-javascript-and-jquery",
-   "topic": "JavaScript and jQuery",
-   "domain": "prog",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-03-27",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "c1fe1d61284949a397f544e2afa131b2",
    "domain_name": "Programming & Dev Tools",
    "game": {
     "hours": 1.5,
@@ -6402,42 +8454,6 @@
    }
   },
   {
-   "id": "2026-08-24-data-govr",
-   "topic": "Data Govr",
-   "domain": "gov",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "data governance"
-   ],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-08-24",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "3c6f64f699d980ec8dc6e57013a6c384",
-   "domain_name": "Data & AI Governance",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
    "id": "2026-08-13-safe-and-reliable-ai-via-guardrails",
    "topic": "Safe and reliable AI via guardrails",
    "domain": "gov",
@@ -6538,40 +8554,6 @@
    "rating": 1,
    "notion_id": "3a8f64f699d98043955de4a4550f5416",
    "domain_name": "AI & LLMs",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2026-07-06-teaching-ai-fluency",
-   "topic": "Teaching AI Fluency",
-   "domain": "teach",
-   "platform": "Anthropic",
-   "source_type": "course",
-   "url": "https://anthropic.skilljar.com/teaching-ai-fluency",
-   "tags": [],
-   "status": "to-do",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-07-06",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "395f64f699d9801285a4e0755152a777",
-   "domain_name": "Teaching & Training",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -7049,40 +9031,6 @@
    "updated": "2026-10-13",
    "rating": 1,
    "notion_id": "373f64f699d980178706c630c9f34ea2",
-   "domain_name": "AI & LLMs",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 0,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 150,
-    "hp_hours": 1.5,
-    "pre_season": false
-   }
-  },
-  {
-   "id": "2026-05-27-claude-101",
-   "topic": "Claude 101",
-   "domain": "ai",
-   "platform": "Anthropic",
-   "source_type": "course",
-   "url": "https://anthropic.skilljar.com/claude-101/383393",
-   "tags": [],
-   "status": "in-progress",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-05-27",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "36df64f699d98006b48bed0d032274da",
    "domain_name": "AI & LLMs",
    "game": {
     "hours": 1.5,
@@ -11744,43 +13692,6 @@
    }
   },
   {
-   "id": "2025-02-11-ai-ethics",
-   "topic": "AI Ethics",
-   "domain": "gov",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "responsible ai"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2025-02-11",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "197f64f699d980c2b1e2c77c01deda8d",
-   "end_date_unknown": true,
-   "domain_name": "Data & AI Governance",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2025-02-01-ai-product-management-specialization",
    "topic": "AI Product Management Specialization",
    "domain": "sys",
@@ -13897,43 +15808,6 @@
    }
   },
   {
-   "id": "2024-06-28-pitch-yourself-learn-to-ignite-curiosity-inspire-action",
-   "topic": "Pitch Yourself! Learn to Ignite Curiosity + Inspire Action",
-   "domain": "comm",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "presentation",
-    "public speaking"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": "2023-04-28",
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-06-28",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "d63e8b295c5843c3a6afa7dd49d6e56a",
-   "domain_name": "Communications",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2024-03-14-course-ce212ab4",
    "topic": "熊厂长",
    "domain": "aiap",
@@ -14081,44 +15955,6 @@
    }
   },
   {
-   "id": "2022-01-17-bi-sql",
-   "topic": "网易 数据分析 (BI + SQL)",
-   "domain": "data",
-   "platform": "Other",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "bi",
-    "data analysis",
-    "sql"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": "2024-07-21",
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-01-17",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "857ed399180c43a683e6aa5fa52a34ab",
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2022-01-12-startup-value-proposition",
    "topic": "Startup Value Proposition",
    "domain": "biz",
@@ -14225,204 +16061,18 @@
     "hp_hours": 0.0,
     "pre_season": true
    }
-  },
-  {
-   "id": "2021-10-26-data-analytics",
-   "topic": "Data Analytics",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "data analysis"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-10-26",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "217e0e98d0be470cb1c24a2a1a1790f2",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-08-19-improve-your-business-analysis-skills",
-   "topic": "Improve Your Business Analysis Skills",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "data analysis"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-08-19",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "88a9927e3ef7406c9c59745f3cbbea7e",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-08-01-become-a-bi-specialist",
-   "topic": "Become a BI Specialist",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "bi"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-08-01",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "66ede135a1014095bf0198fba2c95071",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-07-31-become-a-ba-expert",
-   "topic": "Become a BA Expert",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "data analysis"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-07-31",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "c321306521f541258603e55f42c59136",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
-   "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "",
-   "tags": [
-    "data analysis",
-    "marketing"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-07-28",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "5c7f9af87aa44ee7b444cb850a311852",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
   }
  ],
  "game": {
-  "xp": 150,
-  "level": 1,
-  "rank": "Beginner",
-  "floor": 0,
-  "next_level": 2,
-  "next_rank": "Apprentice",
-  "next_threshold": 300,
-  "xp_to_next": 150,
-  "bar_pct": 50.0,
+  "xp": 1200,
+  "level": 3,
+  "rank": "Analyst",
+  "floor": 800,
+  "next_level": 4,
+  "next_rank": "Practitioner",
+  "next_threshold": 1500,
+  "xp_to_next": 300,
+  "bar_pct": 57.1,
   "levels": [
    {
     "level": 1,
@@ -14470,11 +16120,11 @@
    "est_hours": 1.5,
    "season_start": "2026-10-14"
   },
-  "done": 77,
+  "done": 84,
   "in_progress": 55,
-  "to_do": 217,
+  "to_do": 255,
   "streak": {
-   "current": 0,
+   "current": 1,
    "best": 9,
    "this_week": "2026-W52",
    "recent": [
@@ -14516,7 +16166,7 @@
     },
     {
      "week": "2026-W52",
-     "done": false
+     "done": true
     }
    ]
   },
@@ -14805,6 +16455,1516 @@
  },
  "nodes": [
   {
+   "id": "e:2026-12-25-course-441f64f6-4",
+   "type": "entry",
+   "label": "直播赚钱课",
+   "domain": "biz",
+   "domain_name": "Entrepreneurship & Business",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-12-25-course-441f64f6-4",
+     "topic": "直播赚钱课"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-course-441f64f6-3",
+   "type": "entry",
+   "label": "12节影评变现课",
+   "domain": "biz",
+   "domain_name": "Entrepreneurship & Business",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-12-25-course-441f64f6-3",
+     "topic": "12节影评变现课"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-course-441f64f6-2",
+   "type": "entry",
+   "label": "不懂房子，25分钟也能学会选到好房",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-12-25-course-441f64f6-2",
+     "topic": "不懂房子，25分钟也能学会选到好房"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-course-441f64f6",
+   "type": "entry",
+   "label": "银行不会告诉你的信用卡省钱技巧 巧花钱、赚便宜、薅羊毛",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-12-25-course-441f64f6",
+     "topic": "银行不会告诉你的信用卡省钱技巧 巧花钱、赚便宜、薅羊毛"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-32-ai-fluency-for-scientists-beta",
+   "type": "entry",
+   "label": "CLD 32 AI Fluency for Scientists (beta)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-scientists",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-32-ai-fluency-for-scientists-beta",
+     "topic": "CLD 32 AI Fluency for Scientists (beta)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-31-ai-fluency-for-nonprofits",
+   "type": "entry",
+   "label": "CLD 31 AI Fluency for nonprofits",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-nonprofits",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-31-ai-fluency-for-nonprofits",
+     "topic": "CLD 31 AI Fluency for nonprofits"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-30-ai-fluency-for-pk-12-train",
+   "type": "entry",
+   "label": "CLD 30 AI Fluency for pK-12 Train the Trainer",
+   "domain": "teach",
+   "domain_name": "Teaching & Training",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-30-ai-fluency-for-pk-12-train",
+     "topic": "CLD 30 AI Fluency for pK-12 Train the Trainer"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-29-ai-fluency-for-pk-12-educators",
+   "type": "entry",
+   "label": "CLD 29 AI Fluency for pK-12 educators",
+   "domain": "teach",
+   "domain_name": "Teaching & Training",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-29-ai-fluency-for-pk-12-educators",
+     "topic": "CLD 29 AI Fluency for pK-12 educators"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-28-ai-fluency-for-students",
+   "type": "entry",
+   "label": "CLD 28 AI Fluency for students",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-28-ai-fluency-for-students",
+     "topic": "CLD 28 AI Fluency for students"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-27-ai-fluency-for-educators",
+   "type": "entry",
+   "label": "CLD 27 AI Fluency for educators",
+   "domain": "teach",
+   "domain_name": "Teaching & Training",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-educators",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-27-ai-fluency-for-educators",
+     "topic": "CLD 27 AI Fluency for educators"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-25-ai-fluency-for-creative-work",
+   "type": "entry",
+   "label": "CLD 25 AI Fluency for creative work",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-25-ai-fluency-for-creative-work",
+     "topic": "CLD 25 AI Fluency for creative work"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-24-ai-fluency-for-small-businesses",
+   "type": "entry",
+   "label": "CLD 24 AI Fluency for small businesses",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-24-ai-fluency-for-small-businesses",
+     "topic": "CLD 24 AI Fluency for small businesses"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-23-claude-on-google-cloud",
+   "type": "entry",
+   "label": "CLD 23 Claude on Google Cloud",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "google cloud",
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-23-claude-on-google-cloud",
+     "topic": "CLD 23 Claude on Google Cloud"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-22-claude-with-amazon-bedrock",
+   "type": "entry",
+   "label": "CLD 22 Claude with Amazon Bedrock",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "aws",
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/claude-with-amazon-bedrock",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-22-claude-with-amazon-bedrock",
+     "topic": "CLD 22 Claude with Amazon Bedrock"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-21-introduction-to-evals",
+   "type": "entry",
+   "label": "CLD 21 Introduction to evals",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/introduction-to-evals",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-21-introduction-to-evals",
+     "topic": "CLD 21 Introduction to evals"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-20-tool-use-with-the-messages-api",
+   "type": "entry",
+   "label": "CLD 20 Tool use with the Messages API",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents",
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-20-tool-use-with-the-messages-api",
+     "topic": "CLD 20 Tool use with the Messages API"
+    }
+   ],
+   "degree": 2
+  },
+  {
+   "id": "e:2026-12-25-cld-19-building-with-the-claude-api",
+   "type": "entry",
+   "label": "CLD 19 Building with the Claude API",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents",
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/building-with-the-claude-api",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-19-building-with-the-claude-api",
+     "topic": "CLD 19 Building with the Claude API"
+    }
+   ],
+   "degree": 2
+  },
+  {
+   "id": "e:2026-12-25-cld-18-claude-platform-101",
+   "type": "entry",
+   "label": "CLD 18 Claude Platform 101",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/claude-platform-101",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-18-claude-platform-101",
+     "topic": "CLD 18 Claude Platform 101"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-17-model-context-protocol-advanced-topics",
+   "type": "entry",
+   "label": "CLD 17 Model Context Protocol: Advanced topics",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents"
+   ],
+   "url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-17-model-context-protocol-advanced-topics",
+     "topic": "CLD 17 Model Context Protocol: Advanced topics"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-16-build-an-mcp-server",
+   "type": "entry",
+   "label": "CLD 16 Build an MCP server",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents"
+   ],
+   "url": "https://academy.claude.com/courses/build-an-mcp-server",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-16-build-an-mcp-server",
+     "topic": "CLD 16 Build an MCP server"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-15-introduction-to-model-context-protocol",
+   "type": "entry",
+   "label": "CLD 15 Introduction to Model Context Protocol",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents"
+   ],
+   "url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-15-introduction-to-model-context-protocol",
+     "topic": "CLD 15 Introduction to Model Context Protocol"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-14-introduction-to-subagents",
+   "type": "entry",
+   "label": "CLD 14 Introduction to subagents",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents",
+    "claude code"
+   ],
+   "url": "https://academy.claude.com/courses/introduction-to-subagents",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-14-introduction-to-subagents",
+     "topic": "CLD 14 Introduction to subagents"
+    }
+   ],
+   "degree": 1
+  },
+  {
+   "id": "e:2026-12-25-cld-13-introduction-to-agent-skills",
+   "type": "entry",
+   "label": "CLD 13 Introduction to agent skills",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents",
+    "claude code"
+   ],
+   "url": "https://academy.claude.com/courses/introduction-to-agent-skills",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-13-introduction-to-agent-skills",
+     "topic": "CLD 13 Introduction to agent skills"
+    }
+   ],
+   "degree": 1
+  },
+  {
+   "id": "e:2026-12-25-cld-12-claude-code-in-action",
+   "type": "entry",
+   "label": "CLD 12 Claude Code in action",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "claude code"
+   ],
+   "url": "https://academy.claude.com/courses/claude-code-in-action",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-12-claude-code-in-action",
+     "topic": "CLD 12 Claude Code in action"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-11-claude-code-101",
+   "type": "entry",
+   "label": "CLD 11 Claude Code 101",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "claude code"
+   ],
+   "url": "https://academy.claude.com/courses/claude-code-101",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-11-claude-code-101",
+     "topic": "CLD 11 Claude Code 101"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-10-ai-fluency-for-builders",
+   "type": "entry",
+   "label": "CLD 10 AI Fluency for builders",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-10-ai-fluency-for-builders",
+     "topic": "CLD 10 AI Fluency for builders"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-09-the-ai-native-sdlc-playbook",
+   "type": "entry",
+   "label": "CLD 09 The AI-native SDLC playbook",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "claude code"
+   ],
+   "url": "https://academy.claude.com/courses/ai-native-sdlc-playbook",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-09-the-ai-native-sdlc-playbook",
+     "topic": "CLD 09 The AI-native SDLC playbook"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-08-deploying-claude-enterprise-with-confidence-the",
+   "type": "entry",
+   "label": "CLD 08 Deploying Claude Enterprise with confidence: The five decisions that shape your rollout",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai strategy"
+   ],
+   "url": "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-08-deploying-claude-enterprise-with-confidence-the",
+     "topic": "CLD 08 Deploying Claude Enterprise with confidence: The five decisions that shape your rollout"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-07-building-effective-human-agent-teams-beta",
+   "type": "entry",
+   "label": "CLD 07 Building effective human-agent teams (beta)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "ai agents",
+    "ai leadership"
+   ],
+   "url": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-07-building-effective-human-agent-teams-beta",
+     "topic": "CLD 07 Building effective human-agent teams (beta)"
+    }
+   ],
+   "degree": 1
+  },
+  {
+   "id": "e:2026-12-25-cld-06-introduction-to-claude-tag",
+   "type": "entry",
+   "label": "CLD 06 Introduction to Claude Tag",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/introduction-to-claude-tag",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-06-introduction-to-claude-tag",
+     "topic": "CLD 06 Introduction to Claude Tag"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-05-introduction-to-claude-cowork",
+   "type": "entry",
+   "label": "CLD 05 Introduction to Claude Cowork",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-05-introduction-to-claude-cowork",
+     "topic": "CLD 05 Introduction to Claude Cowork"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-04-give-claude-the-right-context",
+   "type": "entry",
+   "label": "CLD 04 Give Claude the right context",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "llms",
+    "prompt engineering"
+   ],
+   "url": "https://academy.claude.com/courses/give-claude-the-right-context",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-04-give-claude-the-right-context",
+     "topic": "CLD 04 Give Claude the right context"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-03-ai-capabilities-and-limitations",
+   "type": "entry",
+   "label": "CLD 03 AI capabilities and limitations",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "llms"
+   ],
+   "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-03-ai-capabilities-and-limitations",
+     "topic": "CLD 03 AI capabilities and limitations"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-cld-02-ai-fluency-framework-and-foundations",
+   "type": "entry",
+   "label": "CLD 02 AI Fluency: Framework and foundations",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [
+    "gen ai"
+   ],
+   "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+   "entries": [
+    {
+     "id": "2026-12-25-cld-02-ai-fluency-framework-and-foundations",
+     "topic": "CLD 02 AI Fluency: Framework and foundations"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "type": "entry",
+   "label": "AIB 16 - Domain 4 Review: AWS Certified AI Business Strategist (AIB-C01 - English)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "exam prep"
+   ],
+   "url": "https://skillbuilder.aws/learn/XHNH9MCSQS/domain-4-review-aws-certified-ai-business-strategist-aibc01--english/3XT8P7WVKA",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+     "topic": "AIB 16 - Domain 4 Review: AWS Certified AI Business Strategist (AIB-C01 - English)"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "type": "entry",
+   "label": "AIB 15 - Domain 2 Practice: Meeting Simulator: AI Business Strategist (AIB-C01 - English)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "exam prep"
+   ],
+   "url": "https://skillbuilder.aws/learn/HMJ98XZZES/domain-2-practice-meeting-simulator-ai-business-strategist-aibc01--english/D4WZ5R5X4T",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+     "topic": "AIB 15 - Domain 2 Practice: Meeting Simulator: AI Business Strategist (AIB-C01 - English)"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "type": "entry",
+   "label": "AIB 14 - Exam Prep Plan: AWS Certified AI Business Strategist (AIB-C01 - English)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "exam prep"
+   ],
+   "url": "https://skillbuilder.aws/learning-plan/B8J6KKJ45C/exam-prep-plan--aws-certified-ai-business-strategist-aibc01--english/KQ8WMK8CTE",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+     "topic": "AIB 14 - Exam Prep Plan: AWS Certified AI Business Strategist (AIB-C01 - English)"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "type": "entry",
+   "label": "AIB 11 - AWS AI Business Strategist - Establish Data and Infrastructure Foundations for AI",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "url": "https://skillbuilder.aws/learn/VRHD82888X/aws-ai-business-strategist--establish-data-and-infrastructure-foundations-for-ai/NGPCWUPUNS",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+     "topic": "AIB 11 - AWS AI Business Strategist - Establish Data and Infrastructure Foundations for AI"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "type": "entry",
+   "label": "AIB 10 - AWS AI Business Strategist - Assess Business AI Readiness and Maturity",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "url": "https://skillbuilder.aws/learn/HXAY5UZYCN/aws-ai-business-strategist--assess-business-ai-readiness-and-maturity/RCE8PNA8ZW",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+     "topic": "AIB 10 - AWS AI Business Strategist - Assess Business AI Readiness and Maturity"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "type": "entry",
+   "label": "AIB 07 - AWS AI Business Strategist - Responsible AI Principles and Dimensions",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate",
+    "responsible ai"
+   ],
+   "url": "https://skillbuilder.aws/learn/H2AE8YJYF6/aws-ai-business-strategist--responsible-ai-principles-and-dimensions/VPZ21BHKCP",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+     "topic": "AIB 07 - AWS AI Business Strategist - Responsible AI Principles and Dimensions"
+    }
+   ],
+   "degree": 12
+  },
+  {
+   "id": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "entry",
+   "label": "AIB 06 - AWS AI Business Strategist - Position AI for Competitive Advantage",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "url": "https://skillbuilder.aws/learn/5JD48K2DBR/aws-ai-business-strategist--position-ai-for-competitive-advantage/884W32PDTD",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+     "topic": "AIB 06 - AWS AI Business Strategist - Position AI for Competitive Advantage"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "entry",
+   "label": "AIB 05 - AWS AI Business Strategist - Measure and Demonstrate AI Business Value",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "url": "https://skillbuilder.aws/learn/BF3T76GEYK/aws-ai-business-strategist--measure-and-demonstrate-ai-business-value/83CC4VVFEA",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+     "topic": "AIB 05 - AWS AI Business Strategist - Measure and Demonstrate AI Business Value"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "entry",
+   "label": "AIB 01 - AWS AI Business Strategist - Core AI Concepts and Terminology",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "url": "https://skillbuilder.aws/learn/BWXHF6KBGV/aws-ai-business-strategist--core-ai-concepts-and-terminology/1VVDEEFKZK",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+     "topic": "AIB 01 - AWS AI Business Strategist - Core AI Concepts and Terminology"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "entry",
+   "label": "AIB 00 - Public Cohort: AWS Certified AI Business Strategist (optional instructor-led route)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "AWS",
+   "status": "to-do",
+   "tags": [
+    "ai strategy",
+    "aws",
+    "certificate"
+   ],
+   "url": "https://skillbuilder.aws/learn/cohorts-studio/public-cohort/D96FCA1J3Q_en-US",
+   "entries": [
+    {
+     "id": "2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+     "topic": "AIB 00 - Public Cohort: AWS Certified AI Business Strategist (optional instructor-led route)"
+    }
+   ],
+   "degree": 10
+  },
+  {
+   "id": "e:2026-12-25-6000",
+   "type": "entry",
+   "label": "网购达人，二十五分钟教你年省6000",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-12-25-6000",
+     "topic": "网购达人，二十五分钟教你年省6000"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
+   "type": "entry",
+   "label": "Speak Like a Pro: Public Speaking for Professionals",
+   "domain": "comm",
+   "domain_name": "Communications",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [
+    "public speaking"
+   ],
+   "url": "https://www.udemy.com/course/speak-like-a-pro-public-speaking-for-professionals/",
+   "entries": [
+    {
+     "id": "2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
+     "topic": "Speak Like a Pro: Public Speaking for Professionals"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-24-practitioner-certificate-in-personal-data-protection-singapore-wsq",
+   "type": "entry",
+   "label": "Practitioner Certificate in Personal Data Protection (Singapore) (WSQ)",
+   "domain": "gov",
+   "domain_name": "Data & AI Governance",
+   "platform": "Other",
+   "status": "to-do",
+   "tags": [
+    "certificate",
+    "data governance"
+   ],
+   "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/practitioner-certificate-in-personal-data-protection-course-singapore-2020-wsq",
+   "entries": [
+    {
+     "id": "2026-12-24-practitioner-certificate-in-personal-data-protection-singapore-wsq",
+     "topic": "Practitioner Certificate in Personal Data Protection (Singapore) (WSQ)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-24-nus-chief-data-and-ai-officer-programme",
+   "type": "entry",
+   "label": "NUS Chief Data and AI Officer Programme",
+   "domain": "lead",
+   "domain_name": "Leadership & Decision-making",
+   "platform": "Other",
+   "status": "to-do",
+   "tags": [
+    "ai leadership",
+    "cdaio plan"
+   ],
+   "url": "https://nus.comp.emeritus.org/chief-data-and-ai-officer-programme",
+   "entries": [
+    {
+     "id": "2026-12-24-nus-chief-data-and-ai-officer-programme",
+     "topic": "NUS Chief Data and AI Officer Programme"
+    }
+   ],
+   "degree": 3
+  },
+  {
+   "id": "e:2026-12-24-data-visualization-for-decision-makers-and-leaders",
+   "type": "entry",
+   "label": "Data Visualization for Decision Makers and Leaders",
+   "domain": "viz",
+   "domain_name": "Visual Thinking & Storytelling",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [
+    "data visualization"
+   ],
+   "url": "https://www.udemy.com/",
+   "entries": [
+    {
+     "id": "2026-12-24-data-visualization-for-decision-makers-and-leaders",
+     "topic": "Data Visualization for Decision Makers and Leaders"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-07-06-teaching-ai-fluency",
+   "type": "entry",
+   "label": "Teaching AI Fluency",
+   "domain": "teach",
+   "domain_name": "Teaching & Training",
+   "platform": "Anthropic",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://academy.claude.com/courses/teaching-ai-fluency",
+   "entries": [
+    {
+     "id": "2026-07-06-teaching-ai-fluency",
+     "topic": "Teaching AI Fluency"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-06-27-course-38cf64f6",
+   "type": "entry",
+   "label": "吴晓波财富增长课",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "Channel",
+   "status": "to-do",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-06-27-course-38cf64f6",
+     "topic": "吴晓波财富增长课"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-05-27-claude-101",
+   "type": "entry",
+   "label": "Claude 101",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Anthropic",
+   "status": "in-progress",
+   "tags": [],
+   "url": "https://academy.claude.com/courses/claude-101",
+   "entries": [
+    {
+     "id": "2026-05-27-claude-101",
+     "topic": "Claude 101"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2025-12-09-e-720",
+   "type": "entry",
+   "label": "小E 720",
+   "domain": "lang",
+   "domain_name": "Languages",
+   "platform": "小鹅通",
+   "status": "to-do",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2025-12-09-e-720",
+     "topic": "小E 720"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2025-02-11-ai-ethics",
+   "type": "entry",
+   "label": "AI Ethics",
+   "domain": "gov",
+   "domain_name": "Data & AI Governance",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "responsible ai"
+   ],
+   "url": "https://www.linkedin.com/learning/",
+   "entries": [
+    {
+     "id": "2025-02-11-ai-ethics",
+     "topic": "AI Ethics"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2025-01-31-course-18cf64f6",
+   "type": "entry",
+   "label": "AI学习圈-得到",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/",
+   "entries": [
+    {
+     "id": "2025-01-31-course-18cf64f6",
+     "topic": "AI学习圈-得到"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-06-28-research-writing",
+   "type": "entry",
+   "label": "Research Writing",
+   "domain": "comm",
+   "domain_name": "Communications",
+   "platform": "Udemy",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.udemy.com/",
+   "entries": [
+    {
+     "id": "2024-06-28-research-writing",
+     "topic": "Research Writing"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-06-28-pitch-yourself-learn-to-ignite-curiosity-inspire-action",
+   "type": "entry",
+   "label": "Pitch Yourself! Learn to Ignite Curiosity + Inspire Action",
+   "domain": "comm",
+   "domain_name": "Communications",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [
+    "presentation",
+    "public speaking"
+   ],
+   "url": "https://www.udemy.com/course/market-your-message-ignite-curiosity-inspire-action/",
+   "entries": [
+    {
+     "id": "2024-06-28-pitch-yourself-learn-to-ignite-curiosity-inspire-action",
+     "topic": "Pitch Yourself! Learn to Ignite Curiosity + Inspire Action"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-03-11-artificial-intelligence-in-digital-marketing-7-courses-in",
+   "type": "entry",
+   "label": "Artificial Intelligence in Digital Marketing: 7 Courses in 1",
+   "domain": "mkt",
+   "domain_name": "Marketing & Branding",
+   "platform": "Udemy",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.udemy.com/",
+   "entries": [
+    {
+     "id": "2024-03-11-artificial-intelligence-in-digital-marketing-7-courses-in",
+     "topic": "Artificial Intelligence in Digital Marketing: 7 Courses in 1"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-02-23-course-2351b8cb",
+   "type": "entry",
+   "label": "大师兄英语",
+   "domain": "lang",
+   "domain_name": "Languages",
+   "platform": "NetEase",
+   "status": "to-do",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2024-02-23-course-2351b8cb",
+     "topic": "大师兄英语"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2023-11-06-english",
+   "type": "entry",
+   "label": "赵音奇English",
+   "domain": "lang",
+   "domain_name": "Languages",
+   "platform": "小鹅通",
+   "status": "to-do",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2023-11-06-english",
+     "topic": "赵音奇English"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-02-16-course-c5c65dae",
+   "type": "entry",
+   "label": "脱不花-怎样成为高效学习的人",
+   "domain": "prod",
+   "domain_name": "Productivity & Knowledge Systems",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/course/detail?id=LZ1RgB0EW3NK0wjsLbXkP7vj68pDeA",
+   "entries": [
+    {
+     "id": "2022-02-16-course-c5c65dae",
+     "topic": "脱不花-怎样成为高效学习的人"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-02-15-course-c54e42bf",
+   "type": "entry",
+   "label": "增长思维30讲",
+   "domain": "think",
+   "domain_name": "Thinking & Reasoning",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/course/detail?id=D75xge6dAqWVpPasOOVYRzmGO14jPZ",
+   "entries": [
+    {
+     "id": "2022-02-15-course-c54e42bf",
+     "topic": "增长思维30讲"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-02-14-course-b7bcd0ed",
+   "type": "entry",
+   "label": "万维钢-精英日课",
+   "domain": "think",
+   "domain_name": "Thinking & Reasoning",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/course/detail?id=93N5e6Rya4ZJjQYsQgVOmGApwlo08D",
+   "entries": [
+    {
+     "id": "2022-02-14-course-b7bcd0ed",
+     "topic": "万维钢-精英日课"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-02-14-course-7fcec724",
+   "type": "entry",
+   "label": "马徐骏·世界名刊速读",
+   "domain": "think",
+   "domain_name": "Thinking & Reasoning",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/",
+   "entries": [
+    {
+     "id": "2022-02-14-course-7fcec724",
+     "topic": "马徐骏·世界名刊速读"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-01-17-bi-sql",
+   "type": "entry",
+   "label": "网易 数据分析 (BI + SQL)",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [
+    "bi",
+    "data analysis",
+    "sql"
+   ],
+   "url": "",
+   "entries": [
+    {
+     "id": "2022-01-17-bi-sql",
+     "topic": "网易 数据分析 (BI + SQL)"
+    }
+   ],
+   "degree": 2
+  },
+  {
+   "id": "e:2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
+   "type": "entry",
+   "label": "Artificial Intelligence and the Future of Work (2021)",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.udemy.com/course/the-rise-of-artificial-intelligence-at-work-in-2019-beyond/",
+   "entries": [
+    {
+     "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
+     "topic": "Artificial Intelligence and the Future of Work (2021)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
+   "type": "entry",
+   "label": "Advanced Artificial Intelligence in App Creation (2021)",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Udemy",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.udemy.com/course/advanced-artificial-intelligence-in-app-creation/",
+   "entries": [
+    {
+     "id": "2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
+     "topic": "Advanced Artificial Intelligence in App Creation (2021)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-12-19-ace-your-career-with-the-power-of-artificial",
+   "type": "entry",
+   "label": "Ace your career with the Power of Artificial Intelligence",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.udemy.com/course/ace-your-career-with-the-power-of-artificial-intelligence/",
+   "entries": [
+    {
+     "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
+     "topic": "Ace your career with the Power of Artificial Intelligence"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-11-03-course-2a36b3ac",
+   "type": "entry",
+   "label": "薛兆丰经济学",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/course/detail?id=eN7ndm2ploEVb1aH9GKA48zLBYG1vq",
+   "entries": [
+    {
+     "id": "2021-11-03-course-2a36b3ac",
+     "topic": "薛兆丰经济学"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-10-26-data-analytics",
+   "type": "entry",
+   "label": "Data Analytics",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "data analysis"
+   ],
+   "url": "https://365datascience.com/",
+   "entries": [
+    {
+     "id": "2021-10-26-data-analytics",
+     "topic": "Data Analytics"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-10-20-morning-english",
+   "type": "entry",
+   "label": "Morning English",
+   "domain": "lang",
+   "domain_name": "Languages",
+   "platform": "早安英文",
+   "status": "to-do",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2021-10-20-morning-english",
+     "topic": "Morning English"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-08-19-improve-your-business-analysis-skills",
+   "type": "entry",
+   "label": "Improve Your Business Analysis Skills",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "data analysis"
+   ],
+   "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
+   "entries": [
+    {
+     "id": "2021-08-19-improve-your-business-analysis-skills",
+     "topic": "Improve Your Business Analysis Skills"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-08-01-become-a-bi-specialist",
+   "type": "entry",
+   "label": "Become a BI Specialist",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "bi"
+   ],
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
+   "entries": [
+    {
+     "id": "2021-08-01-become-a-bi-specialist",
+     "topic": "Become a BI Specialist"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-07-31-become-a-ba-expert",
+   "type": "entry",
+   "label": "Become a BA Expert",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "data analysis"
+   ],
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-analytics-expert",
+   "entries": [
+    {
+     "id": "2021-07-31-become-a-ba-expert",
+     "topic": "Become a BA Expert"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "type": "entry",
+   "label": "Customer Insights and Consumer Analytics for Organizations: Concepts",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "data analysis",
+    "marketing"
+   ],
+   "url": "https://www.linkedin.com/learning/customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "entries": [
+    {
+     "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
+     "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-07-18-course-0fded5ed",
+   "type": "entry",
+   "label": "香帅北大金融学课",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "得到",
+   "status": "to-do",
+   "tags": [],
+   "url": "https://www.dedao.cn/course/detail?id=OY8PNZj5EavJq1aHpPJn1eqGDdlgw7",
+   "entries": [
+    {
+     "id": "2021-07-18-course-0fded5ed",
+     "topic": "香帅北大金融学课"
+    }
+   ],
+   "degree": 0
+  },
+  {
    "id": "e:2026-09-22-transforming-your-business-with-ai-insead",
    "type": "entry",
    "label": "Transforming Your Business with AI - Insead",
@@ -14860,24 +18020,6 @@
     {
      "id": "2026-10-05-git-and-github",
      "topic": "Git and GitHub"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-06-27-course-38cf64f6",
-   "type": "entry",
-   "label": "吴晓波财富增长课",
-   "domain": "fin",
-   "domain_name": "Finance & Economics",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2026-06-27-course-38cf64f6",
-     "topic": "吴晓波财富增长课"
     }
    ],
    "degree": 0
@@ -15207,24 +18349,6 @@
    "degree": 0
   },
   {
-   "id": "e:2025-01-31-course-18cf64f6",
-   "type": "entry",
-   "label": "AI学习圈-得到",
-   "domain": "ai",
-   "domain_name": "AI & LLMs",
-   "platform": "得到",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2025-01-31-course-18cf64f6",
-     "topic": "AI学习圈-得到"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2024-07-11-intro-to-artificial-general-intelligence-agi-future-of",
    "type": "entry",
    "label": "Intro to Artificial General Intelligence (AGI): Future of AI",
@@ -15261,24 +18385,6 @@
    "degree": 0
   },
   {
-   "id": "e:2024-06-28-research-writing",
-   "type": "entry",
-   "label": "Research Writing",
-   "domain": "comm",
-   "domain_name": "Communications",
-   "platform": "Udemy",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2024-06-28-research-writing",
-     "topic": "Research Writing"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2024-06-28-artificial-intelligence-machine-learning-for-business",
    "type": "entry",
    "label": "Artificial Intelligence & Machine Learning for Business",
@@ -15292,42 +18398,6 @@
     {
      "id": "2024-06-28-artificial-intelligence-machine-learning-for-business",
      "topic": "Artificial Intelligence & Machine Learning for Business"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2024-06-04-money-banking-and-financial-markets",
-   "type": "entry",
-   "label": "Money, Banking, and Financial Markets",
-   "domain": "fin",
-   "domain_name": "Finance & Economics",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2024-06-04-money-banking-and-financial-markets",
-     "topic": "Money, Banking, and Financial Markets"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2024-03-30-business-english",
-   "type": "entry",
-   "label": "Business English",
-   "domain": "lang",
-   "domain_name": "Languages",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2024-03-30-business-english",
-     "topic": "Business English"
     }
    ],
    "degree": 0
@@ -15351,42 +18421,6 @@
    "degree": 0
   },
   {
-   "id": "e:2024-03-11-artificial-intelligence-in-digital-marketing-7-courses-in",
-   "type": "entry",
-   "label": "Artificial Intelligence in Digital Marketing: 7 Courses in 1",
-   "domain": "mkt",
-   "domain_name": "Marketing & Branding",
-   "platform": "Udemy",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2024-03-11-artificial-intelligence-in-digital-marketing-7-courses-in",
-     "topic": "Artificial Intelligence in Digital Marketing: 7 Courses in 1"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2023-09-01-course-b6dc7eb2",
-   "type": "entry",
-   "label": "财商之道",
-   "domain": "fin",
-   "domain_name": "Finance & Economics",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2023-09-01-course-b6dc7eb2",
-     "topic": "财商之道"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2023-06-28-mathematics-for-machine-learning-and-data-science-specialization",
    "type": "entry",
    "label": "Mathematics for Machine Learning and Data Science Specialization",
@@ -15405,24 +18439,6 @@
    "degree": 0
   },
   {
-   "id": "e:2023-06-20-course-ee4ba4be",
-   "type": "entry",
-   "label": "人工智能赋能60讲",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2023-06-20-course-ee4ba4be",
-     "topic": "人工智能赋能60讲"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2023-05-17-ai-a-z",
    "type": "entry",
    "label": "AI A-Z",
@@ -15436,24 +18452,6 @@
     {
      "id": "2023-05-17-ai-a-z",
      "topic": "AI A-Z"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2023-01-16-technical-writing",
-   "type": "entry",
-   "label": "Technical writing",
-   "domain": "comm",
-   "domain_name": "Communications",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2023-01-16-technical-writing",
-     "topic": "Technical writing"
     }
    ],
    "degree": 0
@@ -15513,96 +18511,6 @@
    "degree": 0
   },
   {
-   "id": "e:2022-02-19-business-writing",
-   "type": "entry",
-   "label": "Business writing",
-   "domain": "comm",
-   "domain_name": "Communications",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2022-02-19-business-writing",
-     "topic": "Business writing"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-02-16-course-c5c65dae",
-   "type": "entry",
-   "label": "脱不花-怎样成为高效学习的人",
-   "domain": "prod",
-   "domain_name": "Productivity & Knowledge Systems",
-   "platform": "得到",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2022-02-16-course-c5c65dae",
-     "topic": "脱不花-怎样成为高效学习的人"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-02-15-course-c54e42bf",
-   "type": "entry",
-   "label": "增长思维30讲",
-   "domain": "think",
-   "domain_name": "Thinking & Reasoning",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2022-02-15-course-c54e42bf",
-     "topic": "增长思维30讲"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-02-14-course-b7bcd0ed",
-   "type": "entry",
-   "label": "万维钢-精英日课",
-   "domain": "think",
-   "domain_name": "Thinking & Reasoning",
-   "platform": "得到",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2022-02-14-course-b7bcd0ed",
-     "topic": "万维钢-精英日课"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-02-14-course-7fcec724",
-   "type": "entry",
-   "label": "马徐骏·世界名刊速读",
-   "domain": "think",
-   "domain_name": "Thinking & Reasoning",
-   "platform": "得到",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2022-02-14-course-7fcec724",
-     "topic": "马徐骏·世界名刊速读"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2022-02-06-ibm-data-science",
    "type": "entry",
    "label": "IBM data science",
@@ -15616,60 +18524,6 @@
     {
      "id": "2022-02-06-ibm-data-science",
      "topic": "IBM data science"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
-   "type": "entry",
-   "label": "Artificial Intelligence and the Future of Work (2021)",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
-     "topic": "Artificial Intelligence and the Future of Work (2021)"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
-   "type": "entry",
-   "label": "Advanced Artificial Intelligence in App Creation (2021)",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
-     "topic": "Advanced Artificial Intelligence in App Creation (2021)"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-12-19-ace-your-career-with-the-power-of-artificial",
-   "type": "entry",
-   "label": "Ace your career with the Power of Artificial Intelligence",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "Other",
-   "status": "done",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
-     "topic": "Ace your career with the Power of Artificial Intelligence"
     }
    ],
    "degree": 0
@@ -15711,24 +18565,6 @@
    "degree": 0
   },
   {
-   "id": "e:2021-11-03-course-2a36b3ac",
-   "type": "entry",
-   "label": "薛兆丰经济学",
-   "domain": "fin",
-   "domain_name": "Finance & Economics",
-   "platform": "得到",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-11-03-course-2a36b3ac",
-     "topic": "薛兆丰经济学"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2021-10-07-the-data-science-course-2021-complete-data-science",
    "type": "entry",
    "label": "The Data Science Course 2021: Complete Data Science Bootcamp",
@@ -15760,42 +18596,6 @@
     {
      "id": "2021-09-16-algoexpert",
      "topic": "AlgoExpert"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-07-18-course-0fded5ed",
-   "type": "entry",
-   "label": "香帅北大金融学课",
-   "domain": "fin",
-   "domain_name": "Finance & Economics",
-   "platform": "得到",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-07-18-course-0fded5ed",
-     "topic": "香帅北大金融学课"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-03-27-javascript-and-jquery",
-   "type": "entry",
-   "label": "JavaScript and jQuery",
-   "domain": "prog",
-   "domain_name": "Programming & Dev Tools",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-03-27-javascript-and-jquery",
-     "topic": "JavaScript and jQuery"
     }
    ],
    "degree": 0
@@ -18805,26 +21605,6 @@
    "degree": 1
   },
   {
-   "id": "e:2026-08-24-data-govr",
-   "type": "entry",
-   "label": "Data Govr",
-   "domain": "gov",
-   "domain_name": "Data & AI Governance",
-   "platform": "Other",
-   "status": "to-do",
-   "tags": [
-    "data governance"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2026-08-24-data-govr",
-     "topic": "Data Govr"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2026-08-13-safe-and-reliable-ai-via-guardrails",
    "type": "entry",
    "label": "Safe and reliable AI via guardrails",
@@ -18884,24 +21664,6 @@
     {
      "id": "2026-07-25-ai-prompting-for-everyone",
      "topic": "AI Prompting for Everyone"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-07-06-teaching-ai-fluency",
-   "type": "entry",
-   "label": "Teaching AI Fluency",
-   "domain": "teach",
-   "domain_name": "Teaching & Training",
-   "platform": "Anthropic",
-   "status": "to-do",
-   "tags": [],
-   "url": "https://anthropic.skilljar.com/teaching-ai-fluency",
-   "entries": [
-    {
-     "id": "2026-07-06-teaching-ai-fluency",
-     "topic": "Teaching AI Fluency"
     }
    ],
    "degree": 0
@@ -18985,7 +21747,7 @@
      "topic": "Responsible AI in a Global Context Professional Certificate (UN University)"
     }
    ],
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "e:2026-06-04-ideation-and-exploration-in-the-age-of-ai",
@@ -19172,24 +21934,6 @@
     {
      "id": "2026-06-02-agentic-ai-on-google-cloud",
      "topic": "Agentic AI on Google Cloud"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-05-27-claude-101",
-   "type": "entry",
-   "label": "Claude 101",
-   "domain": "ai",
-   "domain_name": "AI & LLMs",
-   "platform": "Anthropic",
-   "status": "in-progress",
-   "tags": [],
-   "url": "https://anthropic.skilljar.com/claude-101/383393",
-   "entries": [
-    {
-     "id": "2026-05-27-claude-101",
-     "topic": "Claude 101"
     }
    ],
    "degree": 0
@@ -19906,7 +22650,7 @@
      "topic": "Generative AI Leader"
     }
    ],
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "e:2025-12-02-digital-transformation-for-leaders-in-the-ai-era",
@@ -20179,7 +22923,7 @@
      "topic": "Deepseek + RAG 企业智能客服"
     }
    ],
-   "degree": 0
+   "degree": 2
   },
   {
    "id": "e:2025-09-27-zendesk-customer-service-professional-certificate",
@@ -21242,7 +23986,7 @@
      "topic": "Leading with Innovation in the Age of AI"
     }
    ],
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "e:2025-02-14-it-and-cybersecurity-risk-management-essential-training",
@@ -21796,7 +24540,7 @@
      "topic": "AI for Organizational Leaders by Microsoft and LinkedIn"
     }
    ],
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "e:2025-02-14-ai-essentials-for-project-managers",
@@ -21841,26 +24585,6 @@
     }
    ],
    "degree": 12
-  },
-  {
-   "id": "e:2025-02-11-ai-ethics",
-   "type": "entry",
-   "label": "AI Ethics",
-   "domain": "gov",
-   "domain_name": "Data & AI Governance",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "responsible ai"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2025-02-11-ai-ethics",
-     "topic": "AI Ethics"
-    }
-   ],
-   "degree": 0
   },
   {
    "id": "e:2025-02-01-ai-product-management-specialization",
@@ -21926,7 +24650,7 @@
      "topic": "Understanding Generative AI for Tech Leaders"
     }
    ],
-   "degree": 12
+   "degree": 13
   },
   {
    "id": "e:2025-01-21-microsoft-security-essentials-professional-certificate-by-microsoft-and",
@@ -22578,7 +25302,7 @@
      "topic": "AI Business Fundamentals"
     }
    ],
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "e:2024-08-17-mlops-fundamentals",
@@ -23042,7 +25766,7 @@
      "topic": "AWS Certified Machine Learning Specialty 2024 - Hands On!"
     }
    ],
-   "degree": 2
+   "degree": 12
   },
   {
    "id": "e:2024-07-17-ai-and-machine-learning",
@@ -23061,27 +25785,6 @@
     {
      "id": "2024-07-17-ai-and-machine-learning",
      "topic": "AI and Machine Learning"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2024-06-28-pitch-yourself-learn-to-ignite-curiosity-inspire-action",
-   "type": "entry",
-   "label": "Pitch Yourself! Learn to Ignite Curiosity + Inspire Action",
-   "domain": "comm",
-   "domain_name": "Communications",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "presentation",
-    "public speaking"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2024-06-28-pitch-yourself-learn-to-ignite-curiosity-inspire-action",
-     "topic": "Pitch Yourself! Learn to Ignite Curiosity + Inspire Action"
     }
    ],
    "degree": 0
@@ -23170,28 +25873,6 @@
    "degree": 0
   },
   {
-   "id": "e:2022-01-17-bi-sql",
-   "type": "entry",
-   "label": "网易 数据分析 (BI + SQL)",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "Other",
-   "status": "done",
-   "tags": [
-    "bi",
-    "data analysis",
-    "sql"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2022-01-17-bi-sql",
-     "topic": "网易 数据分析 (BI + SQL)"
-    }
-   ],
-   "degree": 2
-  },
-  {
    "id": "e:2022-01-12-startup-value-proposition",
    "type": "entry",
    "label": "Startup Value Proposition",
@@ -23247,107 +25928,6 @@
     {
      "id": "2022-01-11-startup-fund-raising",
      "topic": "Startup Fund Raising"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-10-26-data-analytics",
-   "type": "entry",
-   "label": "Data Analytics",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data analysis"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-10-26-data-analytics",
-     "topic": "Data Analytics"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-08-19-improve-your-business-analysis-skills",
-   "type": "entry",
-   "label": "Improve Your Business Analysis Skills",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data analysis"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-08-19-improve-your-business-analysis-skills",
-     "topic": "Improve Your Business Analysis Skills"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-08-01-become-a-bi-specialist",
-   "type": "entry",
-   "label": "Become a BI Specialist",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "bi"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-08-01-become-a-bi-specialist",
-     "topic": "Become a BI Specialist"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-07-31-become-a-ba-expert",
-   "type": "entry",
-   "label": "Become a BA Expert",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data analysis"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-07-31-become-a-ba-expert",
-     "topic": "Become a BA Expert"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
-   "type": "entry",
-   "label": "Customer Insights and Consumer Analytics for Organizations: Concepts",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data analysis",
-    "marketing"
-   ],
-   "url": "",
-   "entries": [
-    {
-     "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
-     "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts"
     }
    ],
    "degree": 0
@@ -23815,6 +26395,408 @@
    "type": "reference"
   },
   {
+   "source": "e:2026-12-25-cld-20-tool-use-with-the-messages-api",
+   "target": "e:2026-12-25-cld-19-building-with-the-claude-api",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-cld-20-tool-use-with-the-messages-api",
+   "target": "e:2025-10-02-deepseek-rag",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-cld-19-building-with-the-claude-api",
+   "target": "e:2025-10-02-deepseek-rag",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-cld-14-introduction-to-subagents",
+   "target": "e:2026-12-25-cld-13-introduction-to-agent-skills",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-cld-07-building-effective-human-agent-teams-beta",
+   "target": "e:2026-01-02-generative-ai-leader",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "type": "tags",
+   "shared": 4
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "type": "tags",
+   "shared": 4
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-16-domain-4-review-aws-certified-ai",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "type": "tags",
+   "shared": 4
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-15-domain-2-practice-meeting-simulator-ai",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-14-exam-prep-plan-aws-certified-ai",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-11-aws-ai-business-strategist-establish-data",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "target": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "target": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-10-aws-ai-business-strategist-assess-business",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2026-06-07-responsible-ai-in-a-global-context-professional-certificate",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2024-09-10-ai-business-fundamentals",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-07-aws-ai-business-strategist-responsible-ai",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "target": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-06-aws-ai-business-strategist-position-ai",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "target": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-05-aws-ai-business-strategist-measure-and",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "target": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "type": "tags",
+   "shared": 3
+  },
+  {
+   "source": "e:2026-12-25-aib-01-aws-ai-business-strategist-core-ai",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-25-aib-00-public-cohort-aws-certified-ai-business",
+   "target": "e:2024-07-17-aws-certified-machine-learning-specialty-2024-hands-on",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-24-nus-chief-data-and-ai-officer-programme",
+   "target": "e:2025-02-14-leading-with-innovation-in-the-age-of-ai",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-24-nus-chief-data-and-ai-officer-programme",
+   "target": "e:2025-02-14-ai-for-organizational-leaders-by-microsoft-and-linkedin",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2026-12-24-nus-chief-data-and-ai-officer-programme",
+   "target": "e:2025-01-21-understanding-generative-ai-for-tech-leaders",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2022-01-17-bi-sql",
+   "target": "e:2024-07-25-business-intelligence-and-data-analytics-generate-insights",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2022-01-17-bi-sql",
+   "target": "e:2025-04-28-bi-foundations-with-sql-etl-and-data-warehousing",
+   "type": "tags",
+   "shared": 2
+  },
+  {
    "source": "e:2025-05-07-leading-responsible-ai-in-organizations",
    "target": "e:2025-07-29-ai-leadership",
    "type": "tags",
@@ -23931,12 +26913,6 @@
   {
    "source": "e:2024-07-25-google-advanced-data-analytics-professional-certificate",
    "target": "e:2024-07-25-google-data-analytics-professional-certificate",
-   "type": "tags",
-   "shared": 2
-  },
-  {
-   "source": "e:2024-07-25-business-intelligence-and-data-analytics-generate-insights",
-   "target": "e:2022-01-17-bi-sql",
    "type": "tags",
    "shared": 2
   },
@@ -24549,12 +27525,6 @@
   {
    "source": "e:2025-04-28-blockchain-solution-architecture-specialization",
    "target": "e:2025-04-28-blockchain-revolution-specialization",
-   "type": "tags",
-   "shared": 2
-  },
-  {
-   "source": "e:2025-04-28-bi-foundations-with-sql-etl-and-data-warehousing",
-   "target": "e:2022-01-17-bi-sql",
    "type": "tags",
    "shared": 2
   },

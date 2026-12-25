@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-cld-02-ai-fluency-framework-and-foundations",
+  "topic": "CLD 02 AI Fluency: Framework and foundations",
+  "domain": "ai",
+  "platform": "Anthropic",
+  "source_type": "course",
+  "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+  "tags": [
+    "gen ai"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d9810ba27ef5649fc05855"
+}

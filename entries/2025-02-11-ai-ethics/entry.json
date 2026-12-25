@@ -4,7 +4,7 @@
   "domain": "gov",
   "platform": "LinkedIn Learning",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.linkedin.com/learning/",
   "tags": [
     "responsible ai"
   ],
@@ -19,7 +19,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2025-02-11",
-  "updated": "2026-10-13",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "197f64f699d980c2b1e2c77c01deda8d",
   "end_date_unknown": true

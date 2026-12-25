@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-cld-18-claude-platform-101",
+  "topic": "CLD 18 Claude Platform 101",
+  "domain": "aiap",
+  "platform": "Anthropic",
+  "source_type": "course",
+  "url": "https://academy.claude.com/courses/claude-platform-101",
+  "tags": [
+    "llms"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d981b3aa0ed410ad2058a4"
+}

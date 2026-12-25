@@ -4,7 +4,7 @@
   "domain": "comm",
   "platform": "Udemy",
   "source_type": "course",
-  "url": "",
+  "url": "https://www.udemy.com/",
   "tags": [],
   "status": "to-do",
   "start_date": null,
@@ -17,7 +17,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2024-06-28",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "43388ee1f15e4021a67730c51560770b"
 }

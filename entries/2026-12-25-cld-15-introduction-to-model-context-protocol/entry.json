@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-cld-15-introduction-to-model-context-protocol",
+  "topic": "CLD 15 Introduction to Model Context Protocol",
+  "domain": "aiap",
+  "platform": "Anthropic",
+  "source_type": "course",
+  "url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+  "tags": [
+    "ai agents"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d981cda07ff3b1d83c3daf"
+}

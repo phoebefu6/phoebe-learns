@@ -4,7 +4,7 @@
   "domain": "data",
   "platform": "365 Data Science",
   "source_type": "course",
-  "url": "",
+  "url": "https://365datascience.com/",
   "tags": [
     "data analysis"
   ],
@@ -19,7 +19,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2021-10-26",
-  "updated": "2026-10-13",
+  "updated": "2026-12-25",
   "rating": 1,
   "notion_id": "217e0e98d0be470cb1c24a2a1a1790f2",
   "end_date_unknown": true

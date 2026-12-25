@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-cld-16-build-an-mcp-server",
+  "topic": "CLD 16 Build an MCP server",
+  "domain": "aiap",
+  "platform": "Anthropic",
+  "source_type": "course",
+  "url": "https://academy.claude.com/courses/build-an-mcp-server",
+  "tags": [
+    "ai agents"
+  ],
+  "status": "to-do",
+  "start_date": null,
+  "end_date": null,
+  "supporting_doc": "notes.md",
+  "main_ideas": [],
+  "key_points": [],
+  "linked_references": [],
+  "support_readings": [],
+  "linked_courses": [],
+  "research_status": "none",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "rating": 1,
+  "notion_id": "441f64f699d981f397c2e479edfe3f0c"
+}
