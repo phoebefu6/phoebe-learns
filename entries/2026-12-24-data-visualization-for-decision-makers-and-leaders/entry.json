@@ -10,7 +10,7 @@
   ],
   "status": "done",
   "start_date": null,
-  "end_date": "2026-12-25",
+  "end_date": null,
   "supporting_doc": "notes.md",
   "main_ideas": [],
   "key_points": [],
@@ -21,5 +21,6 @@
   "created": "2026-12-24",
   "updated": "2026-12-25",
   "rating": 1,
-  "notion_id": "440f64f699d98172b0e1c68aeff0ee07"
+  "notion_id": "440f64f699d98172b0e1c68aeff0ee07",
+  "end_date_unknown": true
 }
