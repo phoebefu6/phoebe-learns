@@ -10,7 +10,7 @@
   ],
   "status": "done",
   "start_date": null,
-  "end_date": null,
+  "end_date": "2025-12-31",
   "supporting_doc": "notes.md",
   "main_ideas": [],
   "key_points": [],
@@ -19,8 +19,7 @@
   "linked_courses": [],
   "research_status": "none",
   "created": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "rating": 1,
-  "notion_id": "440f64f699d9813284fdd996b99448d1",
-  "end_date_unknown": true
+  "notion_id": "440f64f699d9813284fdd996b99448d1"
 }

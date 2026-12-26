@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "site": "https://phoebefu6.github.io/phoebe-learns/",
  "domains": [
   {
@@ -110,7 +110,7 @@
    "tags": [],
    "status": "done",
    "start_date": null,
-   "end_date": null,
+   "end_date": "2025-12-31",
    "supporting_doc": "notes.md",
    "main_ideas": [],
    "key_points": [],
@@ -119,10 +119,9 @@
    "linked_courses": [],
    "research_status": "none",
    "created": "2026-12-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "rating": 1,
    "notion_id": "441f64f699d981b7bdacc85d229ae097",
-   "end_date_unknown": true,
    "domain_name": "Entrepreneurship & Business",
    "game": {
     "hours": 1.5,
@@ -145,7 +144,7 @@
    "tags": [],
    "status": "done",
    "start_date": null,
-   "end_date": null,
+   "end_date": "2025-12-31",
    "supporting_doc": "notes.md",
    "main_ideas": [],
    "key_points": [],
@@ -154,10 +153,9 @@
    "linked_courses": [],
    "research_status": "none",
    "created": "2026-12-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "rating": 1,
    "notion_id": "441f64f699d981a992daf34623a9bb87",
-   "end_date_unknown": true,
    "domain_name": "Entrepreneurship & Business",
    "game": {
     "hours": 1.5,
@@ -180,7 +178,7 @@
    "tags": [],
    "status": "done",
    "start_date": null,
-   "end_date": null,
+   "end_date": "2025-12-31",
    "supporting_doc": "notes.md",
    "main_ideas": [],
    "key_points": [],
@@ -189,10 +187,9 @@
    "linked_courses": [],
    "research_status": "none",
    "created": "2026-12-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "rating": 1,
    "notion_id": "441f64f699d98176a471dc3b6cab787a",
-   "end_date_unknown": true,
    "domain_name": "Finance & Economics",
    "game": {
     "hours": 1.5,
@@ -215,7 +212,7 @@
    "tags": [],
    "status": "done",
    "start_date": null,
-   "end_date": null,
+   "end_date": "2025-12-31",
    "supporting_doc": "notes.md",
    "main_ideas": [],
    "key_points": [],
@@ -224,11 +221,902 @@
    "linked_courses": [],
    "research_status": "none",
    "created": "2026-12-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "rating": 1,
    "notion_id": "441f64f699d981419722e2f21300c807",
-   "end_date_unknown": true,
    "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2026-12-25-6000",
+   "topic": "网购达人，二十五分钟教你年省6000",
+   "domain": "fin",
+   "platform": "NetEase",
+   "source_type": "course",
+   "url": "",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-25",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "441f64f699d981538c89c22fc4985bcb",
+   "domain_name": "Finance & Economics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
+   "topic": "Speak Like a Pro: Public Speaking for Professionals",
+   "domain": "comm",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/speak-like-a-pro-public-speaking-for-professionals/",
+   "tags": [
+    "public speaking"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-24",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "440f64f699d9813284fdd996b99448d1",
+   "domain_name": "Communications",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2026-12-24-data-visualization-for-decision-makers-and-leaders",
+   "topic": "Data Visualization for Decision Makers and Leaders",
+   "domain": "viz",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/",
+   "tags": [
+    "data visualization"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-12-24",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "440f64f699d98172b0e1c68aeff0ee07",
+   "domain_name": "Visual Thinking & Storytelling",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
+   "topic": "Starting a Career in Data Science (Ken Jee)",
+   "domain": "career",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
+   "tags": [
+    "data-science",
+    "career"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-10-05",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "3f9f64f699d981538e73dab5e009263c",
+   "domain_name": "Career & Exams",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2026-10-05-git-and-github",
+   "topic": "Git and GitHub",
+   "domain": "prog",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/git-and-github/",
+   "tags": [
+    "git",
+    "github"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2026-10-05",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "3f9f64f699d98157bebdffad52ca72b8",
+   "domain_name": "Programming & Dev Tools",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2025-05-07-leading-responsible-ai-in-organizations",
+   "topic": "Leading Responsible AI in Organizations",
+   "domain": "gov",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/leading-responsible-ai-in-organizations",
+   "tags": [
+    "ai leadership",
+    "responsible ai"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2025-05-07",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "1ecf64f699d980c3a994e3333e59a856",
+   "domain_name": "Data & AI Governance",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2025-02-11-ai-ethics",
+   "topic": "AI Ethics",
+   "domain": "gov",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/",
+   "tags": [
+    "responsible ai"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2025-02-11",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "197f64f699d980c2b1e2c77c01deda8d",
+   "domain_name": "Data & AI Governance",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2024-12-10-lakehouse-fundamentals",
+   "topic": "Lakehouse Fundamentals",
+   "domain": "deng",
+   "platform": "Databricks",
+   "source_type": "course",
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
+   "tags": [
+    "data architecture",
+    "databricks"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-12-10",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "158f64f699d9805da70ad5c20abd9ca8",
+   "domain_name": "Data Engineering & Infra",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2024-12-09-generative-ai-fundamentals-databricks",
+   "topic": "Generative AI Fundamentals (Databricks)",
+   "domain": "ai",
+   "platform": "Databricks",
+   "source_type": "course",
+   "url": "https://www.databricks.com/training/catalog/generative-ai-fundamentals-accreditation-1811",
+   "tags": [
+    "databricks",
+    "gen ai",
+    "llms"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-12-09",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "157f64f699d980ceb76fc8c08a7c1882",
+   "domain_name": "AI & LLMs",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2024-12-09-dbr-fundamentals",
+   "topic": "DBR Fundamentals",
+   "domain": "deng",
+   "platform": "Databricks",
+   "source_type": "course",
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
+   "tags": [
+    "cloud",
+    "databricks"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-12-09",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "157f64f699d980bea767d4e553e07764",
+   "domain_name": "Data Engineering & Infra",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2024-07-24-business-presentation-skills-excellence-made-easy",
+   "topic": "Business Presentation Skills - Excellence Made Easy",
+   "domain": "comm",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/the-engaging-presenter/learn/lecture/6318880#overview",
+   "tags": [
+    "presentation"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2024-07-24",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "889968473a1f4365a8fdaf5be6a478c0",
+   "domain_name": "Communications",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2022-11-09-data-driven-business-growth",
+   "topic": "Data-Driven Business Growth",
+   "domain": "data",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/data-driven-business-growth/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-11-09",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "e9947c025b4d43e9bc9c6a6f57ba8962",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2022-10-01-essential-non-technical-skills-of-effective-data-scientists",
+   "topic": "Essential Non-Technical Skills of Effective Data Scientists",
+   "domain": "ds",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/essential-non-technical-skills-of-effective-data-scientists/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-10-01",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "f34f9a3151264e6b866081beaa9dd064",
+   "domain_name": "Data Science",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2022-02-06-ibm-data-science",
+   "topic": "IBM data science",
+   "domain": "ds",
+   "platform": "Coursera Plus",
+   "source_type": "course",
+   "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2022-02-06",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "4ea92592b49148ccb022b6b409739333",
+   "domain_name": "Data Science",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
+   "topic": "Artificial Intelligence and the Future of Work (2021)",
+   "domain": "aiap",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/the-rise-of-artificial-intelligence-at-work-in-2019-beyond/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-12-20",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "5c01b58a565f429c85b5764a4762fd6d",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
+   "topic": "Ace your career with the Power of Artificial Intelligence",
+   "domain": "aiap",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/ace-your-career-with-the-power-of-artificial-intelligence/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-12-19",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "477bc48c213b48078b0e68269b00c9b1",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-11-14-product-management-for-ai-data-science",
+   "topic": "Product Management for AI & Data Science",
+   "domain": "sys",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/product-management-for-ai-data-science/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-11-14",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "afe5fada73d845cf80e3bd0f082c322d",
+   "domain_name": "System & Product Design",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-11-12-ai-applications-for-business-success",
+   "topic": "AI Applications for Business Success",
+   "domain": "aiap",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/ai-applications-for-business-success/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-11-12",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "6403ef4453834571addcc526c6390df3",
+   "domain_name": "Applied AI",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-10-26-data-analytics",
+   "topic": "Data Analytics",
+   "domain": "data",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/",
+   "tags": [
+    "data analysis"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-10-26",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "217e0e98d0be470cb1c24a2a1a1790f2",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-10-25-business-analytics",
+   "topic": "Business Analytics",
+   "domain": "data",
+   "platform": "365 Data Science",
+   "source_type": "course",
+   "url": "https://365datascience.com/courses/introduction-to-business-analytics/",
+   "tags": [
+    "data analysis",
+    "excel",
+    "statistics"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-10-25",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "cf866fef71c3419b83fdf9e486a92c50",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-10-07-the-data-science-course-2021-complete-data-science",
+   "topic": "The Data Science Course 2021: Complete Data Science Bootcamp",
+   "domain": "ds",
+   "platform": "Udemy",
+   "source_type": "course",
+   "url": "https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/",
+   "tags": [],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-10-07",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "aee2a3ae47824d928cc4a58498dae9de",
+   "domain_name": "Data Science",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-08-19-improve-your-business-analysis-skills",
+   "topic": "Improve Your Business Analysis Skills",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
+   "tags": [
+    "data analysis"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-08-19",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "88a9927e3ef7406c9c59745f3cbbea7e",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-08-01-become-a-bi-specialist",
+   "topic": "Become a BI Specialist",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
+   "tags": [
+    "bi"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-08-01",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "66ede135a1014095bf0198fba2c95071",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-07-31-become-a-ba-expert",
+   "topic": "Become a BA Expert",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-analytics-expert",
+   "tags": [
+    "data analysis"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-07-31",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "c321306521f541258603e55f42c59136",
+   "domain_name": "Data & Analytics",
+   "game": {
+    "hours": 1.5,
+    "hours_estimated": true,
+    "progress_pct": 100,
+    "xp": 0,
+    "xp_full": 150,
+    "reward_xp": 0,
+    "hp_hours": 0.0,
+    "pre_season": true
+   }
+  },
+  {
+   "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts",
+   "domain": "data",
+   "platform": "LinkedIn Learning",
+   "source_type": "course",
+   "url": "https://www.linkedin.com/learning/customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "tags": [
+    "data analysis",
+    "marketing"
+   ],
+   "status": "done",
+   "start_date": null,
+   "end_date": "2025-12-31",
+   "supporting_doc": "notes.md",
+   "main_ideas": [],
+   "key_points": [],
+   "linked_references": [],
+   "support_readings": [],
+   "linked_courses": [],
+   "research_status": "none",
+   "created": "2021-07-28",
+   "updated": "2026-12-26",
+   "rating": 1,
+   "notion_id": "5c7f9af87aa44ee7b444cb850a311852",
+   "domain_name": "Data & Analytics",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -1713,78 +2601,6 @@
    }
   },
   {
-   "id": "2026-12-25-6000",
-   "topic": "网购达人，二十五分钟教你年省6000",
-   "domain": "fin",
-   "platform": "NetEase",
-   "source_type": "course",
-   "url": "",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-12-25",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "441f64f699d981538c89c22fc4985bcb",
-   "end_date_unknown": true,
-   "domain_name": "Finance & Economics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
-   "topic": "Speak Like a Pro: Public Speaking for Professionals",
-   "domain": "comm",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/course/speak-like-a-pro-public-speaking-for-professionals/",
-   "tags": [
-    "public speaking"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-12-24",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "440f64f699d9813284fdd996b99448d1",
-   "end_date_unknown": true,
-   "domain_name": "Communications",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2026-12-24-practitioner-certificate-in-personal-data-protection-singapore-wsq",
    "topic": "Practitioner Certificate in Personal Data Protection (Singapore) (WSQ)",
    "domain": "gov",
@@ -1856,43 +2672,6 @@
     "reward_xp": 150,
     "hp_hours": 1.5,
     "pre_season": false
-   }
-  },
-  {
-   "id": "2026-12-24-data-visualization-for-decision-makers-and-leaders",
-   "topic": "Data Visualization for Decision Makers and Leaders",
-   "domain": "viz",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/",
-   "tags": [
-    "data visualization"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-12-24",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "440f64f699d98172b0e1c68aeff0ee07",
-   "end_date_unknown": true,
-   "domain_name": "Visual Thinking & Storytelling",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
    }
   },
   {
@@ -2029,43 +2808,6 @@
     "reward_xp": 150,
     "hp_hours": 1.5,
     "pre_season": false
-   }
-  },
-  {
-   "id": "2025-02-11-ai-ethics",
-   "topic": "AI Ethics",
-   "domain": "gov",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "https://www.linkedin.com/learning/",
-   "tags": [
-    "responsible ai"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2025-02-11",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "197f64f699d980c2b1e2c77c01deda8d",
-   "end_date_unknown": true,
-   "domain_name": "Data & AI Governance",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
    }
   },
   {
@@ -2450,41 +3192,6 @@
    }
   },
   {
-   "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
-   "topic": "Artificial Intelligence and the Future of Work (2021)",
-   "domain": "aiap",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/course/the-rise-of-artificial-intelligence-at-work-in-2019-beyond/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-12-20",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "5c01b58a565f429c85b5764a4762fd6d",
-   "end_date_unknown": true,
-   "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
    "topic": "Advanced Artificial Intelligence in App Creation (2021)",
    "domain": "aiap",
@@ -2516,41 +3223,6 @@
     "reward_xp": 150,
     "hp_hours": 1.5,
     "pre_season": false
-   }
-  },
-  {
-   "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
-   "topic": "Ace your career with the Power of Artificial Intelligence",
-   "domain": "aiap",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/course/ace-your-career-with-the-power-of-artificial-intelligence/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-12-19",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "477bc48c213b48078b0e68269b00c9b1",
-   "end_date_unknown": true,
-   "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
    }
   },
   {
@@ -2588,43 +3260,6 @@
    }
   },
   {
-   "id": "2021-10-26-data-analytics",
-   "topic": "Data Analytics",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/",
-   "tags": [
-    "data analysis"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-10-26",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "217e0e98d0be470cb1c24a2a1a1790f2",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2021-10-20-morning-english",
    "topic": "Morning English",
    "domain": "lang",
@@ -2656,155 +3291,6 @@
     "reward_xp": 150,
     "hp_hours": 1.5,
     "pre_season": false
-   }
-  },
-  {
-   "id": "2021-08-19-improve-your-business-analysis-skills",
-   "topic": "Improve Your Business Analysis Skills",
-   "domain": "data",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
-   "tags": [
-    "data analysis"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-08-19",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "88a9927e3ef7406c9c59745f3cbbea7e",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-08-01-become-a-bi-specialist",
-   "topic": "Become a BI Specialist",
-   "domain": "data",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
-   "tags": [
-    "bi"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-08-01",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "66ede135a1014095bf0198fba2c95071",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-07-31-become-a-ba-expert",
-   "topic": "Become a BA Expert",
-   "domain": "data",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "https://www.linkedin.com/learning/paths/become-a-business-analytics-expert",
-   "tags": [
-    "data analysis"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-07-31",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "c321306521f541258603e55f42c59136",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
-   "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts",
-   "domain": "data",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "https://www.linkedin.com/learning/customer-insights-and-consumer-analytics-for-organizations-concepts",
-   "tags": [
-    "data analysis",
-    "marketing"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-07-28",
-   "updated": "2026-12-25",
-   "rating": 1,
-   "notion_id": "5c7f9af87aa44ee7b444cb850a311852",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
    }
   },
   {
@@ -2873,82 +3359,6 @@
     "reward_xp": 0,
     "hp_hours": 0.0,
     "pre_season": false
-   }
-  },
-  {
-   "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
-   "topic": "Starting a Career in Data Science (Ken Jee)",
-   "domain": "career",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
-   "tags": [
-    "data-science",
-    "career"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-10-05",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "3f9f64f699d981538e73dab5e009263c",
-   "end_date_unknown": true,
-   "domain_name": "Career & Exams",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2026-10-05-git-and-github",
-   "topic": "Git and GitHub",
-   "domain": "prog",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/git-and-github/",
-   "tags": [
-    "git",
-    "github"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2026-10-05",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "3f9f64f699d98157bebdffad52ca72b8",
-   "end_date_unknown": true,
-   "domain_name": "Programming & Dev Tools",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
    }
   },
   {
@@ -3799,216 +4209,6 @@
     "reward_xp": 150,
     "hp_hours": 1.5,
     "pre_season": false
-   }
-  },
-  {
-   "id": "2022-11-09-data-driven-business-growth",
-   "topic": "Data-Driven Business Growth",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/data-driven-business-growth/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-11-09",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "e9947c025b4d43e9bc9c6a6f57ba8962",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2022-10-01-essential-non-technical-skills-of-effective-data-scientists",
-   "topic": "Essential Non-Technical Skills of Effective Data Scientists",
-   "domain": "ds",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/course/essential-non-technical-skills-of-effective-data-scientists/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-10-01",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "f34f9a3151264e6b866081beaa9dd064",
-   "end_date_unknown": true,
-   "domain_name": "Data Science",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2022-02-06-ibm-data-science",
-   "topic": "IBM data science",
-   "domain": "ds",
-   "platform": "Coursera Plus",
-   "source_type": "course",
-   "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2022-02-06",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "4ea92592b49148ccb022b6b409739333",
-   "end_date_unknown": true,
-   "domain_name": "Data Science",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-11-14-product-management-for-ai-data-science",
-   "topic": "Product Management for AI & Data Science",
-   "domain": "sys",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/product-management-for-ai-data-science/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-11-14",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "afe5fada73d845cf80e3bd0f082c322d",
-   "end_date_unknown": true,
-   "domain_name": "System & Product Design",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-11-12-ai-applications-for-business-success",
-   "topic": "AI Applications for Business Success",
-   "domain": "aiap",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/ai-applications-for-business-success/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-11-12",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "6403ef4453834571addcc526c6390df3",
-   "end_date_unknown": true,
-   "domain_name": "Applied AI",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-10-07-the-data-science-course-2021-complete-data-science",
-   "topic": "The Data Science Course 2021: Complete Data Science Bootcamp",
-   "domain": "ds",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/",
-   "tags": [],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-10-07",
-   "updated": "2026-12-16",
-   "rating": 1,
-   "notion_id": "aee2a3ae47824d928cc4a58498dae9de",
-   "end_date_unknown": true,
-   "domain_name": "Data Science",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
    }
   },
   {
@@ -7171,44 +7371,6 @@
    }
   },
   {
-   "id": "2025-05-07-leading-responsible-ai-in-organizations",
-   "topic": "Leading Responsible AI in Organizations",
-   "domain": "gov",
-   "platform": "LinkedIn Learning",
-   "source_type": "course",
-   "url": "https://www.linkedin.com/learning/leading-responsible-ai-in-organizations",
-   "tags": [
-    "ai leadership",
-    "responsible ai"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2025-05-07",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "1ecf64f699d980c3a994e3333e59a856",
-   "end_date_unknown": true,
-   "domain_name": "Data & AI Governance",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2025-03-04-finance-for-managers-professional-certificate",
    "topic": "Finance for Managers Professional Certificate",
    "domain": "fin",
@@ -7358,121 +7520,6 @@
    }
   },
   {
-   "id": "2024-12-10-lakehouse-fundamentals",
-   "topic": "Lakehouse Fundamentals",
-   "domain": "deng",
-   "platform": "Databricks",
-   "source_type": "course",
-   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
-   "tags": [
-    "data architecture",
-    "databricks"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-12-10",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "158f64f699d9805da70ad5c20abd9ca8",
-   "end_date_unknown": true,
-   "domain_name": "Data Engineering & Infra",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2024-12-09-generative-ai-fundamentals-databricks",
-   "topic": "Generative AI Fundamentals (Databricks)",
-   "domain": "ai",
-   "platform": "Databricks",
-   "source_type": "course",
-   "url": "https://www.databricks.com/training/catalog/generative-ai-fundamentals-accreditation-1811",
-   "tags": [
-    "databricks",
-    "gen ai",
-    "llms"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-12-09",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "157f64f699d980ceb76fc8c08a7c1882",
-   "end_date_unknown": true,
-   "domain_name": "AI & LLMs",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2024-12-09-dbr-fundamentals",
-   "topic": "DBR Fundamentals",
-   "domain": "deng",
-   "platform": "Databricks",
-   "source_type": "course",
-   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
-   "tags": [
-    "cloud",
-    "databricks"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-12-09",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "157f64f699d980bea767d4e553e07764",
-   "end_date_unknown": true,
-   "domain_name": "Data Engineering & Infra",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2024-07-25-google-advanced-data-analytics-professional-certificate",
    "topic": "Google Advanced Data Analytics Professional Certificate",
    "domain": "data",
@@ -7571,45 +7618,6 @@
    "rating": 1,
    "notion_id": "bb28c9efea184f6f89601f2716133b1d",
    "domain_name": "Entrepreneurship & Business",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
-   "id": "2021-10-25-business-analytics",
-   "topic": "Business Analytics",
-   "domain": "data",
-   "platform": "365 Data Science",
-   "source_type": "course",
-   "url": "https://365datascience.com/courses/introduction-to-business-analytics/",
-   "tags": [
-    "data analysis",
-    "excel",
-    "statistics"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2021-10-25",
-   "updated": "2026-10-15",
-   "rating": 1,
-   "notion_id": "cf866fef71c3419b83fdf9e486a92c50",
-   "end_date_unknown": true,
-   "domain_name": "Data & Analytics",
    "game": {
     "hours": 1.5,
     "hours_estimated": true,
@@ -15404,43 +15412,6 @@
    }
   },
   {
-   "id": "2024-07-24-business-presentation-skills-excellence-made-easy",
-   "topic": "Business Presentation Skills - Excellence Made Easy",
-   "domain": "comm",
-   "platform": "Udemy",
-   "source_type": "course",
-   "url": "https://www.udemy.com/course/the-engaging-presenter/learn/lecture/6318880#overview",
-   "tags": [
-    "presentation"
-   ],
-   "status": "done",
-   "start_date": null,
-   "end_date": null,
-   "supporting_doc": "notes.md",
-   "main_ideas": [],
-   "key_points": [],
-   "linked_references": [],
-   "support_readings": [],
-   "linked_courses": [],
-   "research_status": "none",
-   "created": "2024-07-24",
-   "updated": "2026-10-13",
-   "rating": 1,
-   "notion_id": "889968473a1f4365a8fdaf5be6a478c0",
-   "end_date_unknown": true,
-   "domain_name": "Communications",
-   "game": {
-    "hours": 1.5,
-    "hours_estimated": true,
-    "progress_pct": 100,
-    "xp": 0,
-    "xp_full": 150,
-    "reward_xp": 0,
-    "hp_hours": 0.0,
-    "pre_season": true
-   }
-  },
-  {
    "id": "2024-07-20-python",
    "topic": "Python数据分析",
    "domain": "ds",
@@ -16274,7 +16245,7 @@
     "name": "First in Programming & Dev Tools",
     "rule": "Finish a Programming & Dev Tools course.",
     "earned": true,
-    "earned_on": null,
+    "earned_on": "2025-12-31",
     "by": "2026-10-05-git-and-github",
     "latest": false
    },
@@ -16344,8 +16315,8 @@
     "name": "First in Finance & Economics",
     "rule": "Finish a Finance & Economics course.",
     "earned": true,
-    "earned_on": "2026-05-16",
-    "by": "2025-11-09-econometrics-i",
+    "earned_on": "2025-12-31",
+    "by": "2026-12-25-6000",
     "latest": false
    },
    {
@@ -16394,7 +16365,7 @@
     "name": "First in Career & Exams",
     "rule": "Finish a Career & Exams course.",
     "earned": true,
-    "earned_on": null,
+    "earned_on": "2025-12-31",
     "by": "2026-10-05-starting-a-career-in-data-science-ken-jee",
     "latest": false
    },
@@ -16444,8 +16415,8 @@
     "name": "50 courses done",
     "rule": "Finish 50 courses.",
     "earned": true,
-    "earned_on": "2026-06-26",
-    "by": "2026-10-05-data-analysis-with-chatgpt",
+    "earned_on": "2025-12-31",
+    "by": "2021-10-07-the-data-science-course-2021-complete-data-science",
     "latest": true
    },
    {
@@ -16529,6 +16500,498 @@
     {
      "id": "2026-12-25-course-441f64f6",
      "topic": "银行不会告诉你的信用卡省钱技巧 巧花钱、赚便宜、薅羊毛"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-25-6000",
+   "type": "entry",
+   "label": "网购达人，二十五分钟教你年省6000",
+   "domain": "fin",
+   "domain_name": "Finance & Economics",
+   "platform": "NetEase",
+   "status": "done",
+   "tags": [],
+   "url": "",
+   "entries": [
+    {
+     "id": "2026-12-25-6000",
+     "topic": "网购达人，二十五分钟教你年省6000"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
+   "type": "entry",
+   "label": "Speak Like a Pro: Public Speaking for Professionals",
+   "domain": "comm",
+   "domain_name": "Communications",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [
+    "public speaking"
+   ],
+   "url": "https://www.udemy.com/course/speak-like-a-pro-public-speaking-for-professionals/",
+   "entries": [
+    {
+     "id": "2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
+     "topic": "Speak Like a Pro: Public Speaking for Professionals"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-12-24-data-visualization-for-decision-makers-and-leaders",
+   "type": "entry",
+   "label": "Data Visualization for Decision Makers and Leaders",
+   "domain": "viz",
+   "domain_name": "Visual Thinking & Storytelling",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [
+    "data visualization"
+   ],
+   "url": "https://www.udemy.com/",
+   "entries": [
+    {
+     "id": "2026-12-24-data-visualization-for-decision-makers-and-leaders",
+     "topic": "Data Visualization for Decision Makers and Leaders"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-10-05-starting-a-career-in-data-science-ken-jee",
+   "type": "entry",
+   "label": "Starting a Career in Data Science (Ken Jee)",
+   "domain": "career",
+   "domain_name": "Career & Exams",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "data-science",
+    "career"
+   ],
+   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
+   "entries": [
+    {
+     "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
+     "topic": "Starting a Career in Data Science (Ken Jee)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2026-10-05-git-and-github",
+   "type": "entry",
+   "label": "Git and GitHub",
+   "domain": "prog",
+   "domain_name": "Programming & Dev Tools",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "git",
+    "github"
+   ],
+   "url": "https://365datascience.com/courses/git-and-github/",
+   "entries": [
+    {
+     "id": "2026-10-05-git-and-github",
+     "topic": "Git and GitHub"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2025-05-07-leading-responsible-ai-in-organizations",
+   "type": "entry",
+   "label": "Leading Responsible AI in Organizations",
+   "domain": "gov",
+   "domain_name": "Data & AI Governance",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "ai leadership",
+    "responsible ai"
+   ],
+   "url": "https://www.linkedin.com/learning/leading-responsible-ai-in-organizations",
+   "entries": [
+    {
+     "id": "2025-05-07-leading-responsible-ai-in-organizations",
+     "topic": "Leading Responsible AI in Organizations"
+    }
+   ],
+   "degree": 1
+  },
+  {
+   "id": "e:2025-02-11-ai-ethics",
+   "type": "entry",
+   "label": "AI Ethics",
+   "domain": "gov",
+   "domain_name": "Data & AI Governance",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "responsible ai"
+   ],
+   "url": "https://www.linkedin.com/learning/",
+   "entries": [
+    {
+     "id": "2025-02-11-ai-ethics",
+     "topic": "AI Ethics"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-12-10-lakehouse-fundamentals",
+   "type": "entry",
+   "label": "Lakehouse Fundamentals",
+   "domain": "deng",
+   "domain_name": "Data Engineering & Infra",
+   "platform": "Databricks",
+   "status": "done",
+   "tags": [
+    "data architecture",
+    "databricks"
+   ],
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
+   "entries": [
+    {
+     "id": "2024-12-10-lakehouse-fundamentals",
+     "topic": "Lakehouse Fundamentals"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-12-09-generative-ai-fundamentals-databricks",
+   "type": "entry",
+   "label": "Generative AI Fundamentals (Databricks)",
+   "domain": "ai",
+   "domain_name": "AI & LLMs",
+   "platform": "Databricks",
+   "status": "done",
+   "tags": [
+    "databricks",
+    "gen ai",
+    "llms"
+   ],
+   "url": "https://www.databricks.com/training/catalog/generative-ai-fundamentals-accreditation-1811",
+   "entries": [
+    {
+     "id": "2024-12-09-generative-ai-fundamentals-databricks",
+     "topic": "Generative AI Fundamentals (Databricks)"
+    }
+   ],
+   "degree": 1
+  },
+  {
+   "id": "e:2024-12-09-dbr-fundamentals",
+   "type": "entry",
+   "label": "DBR Fundamentals",
+   "domain": "deng",
+   "domain_name": "Data Engineering & Infra",
+   "platform": "Databricks",
+   "status": "done",
+   "tags": [
+    "cloud",
+    "databricks"
+   ],
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
+   "entries": [
+    {
+     "id": "2024-12-09-dbr-fundamentals",
+     "topic": "DBR Fundamentals"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2024-07-24-business-presentation-skills-excellence-made-easy",
+   "type": "entry",
+   "label": "Business Presentation Skills - Excellence Made Easy",
+   "domain": "comm",
+   "domain_name": "Communications",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [
+    "presentation"
+   ],
+   "url": "https://www.udemy.com/course/the-engaging-presenter/learn/lecture/6318880#overview",
+   "entries": [
+    {
+     "id": "2024-07-24-business-presentation-skills-excellence-made-easy",
+     "topic": "Business Presentation Skills - Excellence Made Easy"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-11-09-data-driven-business-growth",
+   "type": "entry",
+   "label": "Data-Driven Business Growth",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [],
+   "url": "https://365datascience.com/courses/data-driven-business-growth/",
+   "entries": [
+    {
+     "id": "2022-11-09-data-driven-business-growth",
+     "topic": "Data-Driven Business Growth"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-10-01-essential-non-technical-skills-of-effective-data-scientists",
+   "type": "entry",
+   "label": "Essential Non-Technical Skills of Effective Data Scientists",
+   "domain": "ds",
+   "domain_name": "Data Science",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.udemy.com/course/essential-non-technical-skills-of-effective-data-scientists/",
+   "entries": [
+    {
+     "id": "2022-10-01-essential-non-technical-skills-of-effective-data-scientists",
+     "topic": "Essential Non-Technical Skills of Effective Data Scientists"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2022-02-06-ibm-data-science",
+   "type": "entry",
+   "label": "IBM data science",
+   "domain": "ds",
+   "domain_name": "Data Science",
+   "platform": "Coursera Plus",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+   "entries": [
+    {
+     "id": "2022-02-06-ibm-data-science",
+     "topic": "IBM data science"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
+   "type": "entry",
+   "label": "Artificial Intelligence and the Future of Work (2021)",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.udemy.com/course/the-rise-of-artificial-intelligence-at-work-in-2019-beyond/",
+   "entries": [
+    {
+     "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
+     "topic": "Artificial Intelligence and the Future of Work (2021)"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-12-19-ace-your-career-with-the-power-of-artificial",
+   "type": "entry",
+   "label": "Ace your career with the Power of Artificial Intelligence",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.udemy.com/course/ace-your-career-with-the-power-of-artificial-intelligence/",
+   "entries": [
+    {
+     "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
+     "topic": "Ace your career with the Power of Artificial Intelligence"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-11-14-product-management-for-ai-data-science",
+   "type": "entry",
+   "label": "Product Management for AI & Data Science",
+   "domain": "sys",
+   "domain_name": "System & Product Design",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [],
+   "url": "https://365datascience.com/courses/product-management-for-ai-data-science/",
+   "entries": [
+    {
+     "id": "2021-11-14-product-management-for-ai-data-science",
+     "topic": "Product Management for AI & Data Science"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-11-12-ai-applications-for-business-success",
+   "type": "entry",
+   "label": "AI Applications for Business Success",
+   "domain": "aiap",
+   "domain_name": "Applied AI",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [],
+   "url": "https://365datascience.com/courses/ai-applications-for-business-success/",
+   "entries": [
+    {
+     "id": "2021-11-12-ai-applications-for-business-success",
+     "topic": "AI Applications for Business Success"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-10-26-data-analytics",
+   "type": "entry",
+   "label": "Data Analytics",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "data analysis"
+   ],
+   "url": "https://365datascience.com/",
+   "entries": [
+    {
+     "id": "2021-10-26-data-analytics",
+     "topic": "Data Analytics"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-10-25-business-analytics",
+   "type": "entry",
+   "label": "Business Analytics",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "365 Data Science",
+   "status": "done",
+   "tags": [
+    "data analysis",
+    "excel",
+    "statistics"
+   ],
+   "url": "https://365datascience.com/courses/introduction-to-business-analytics/",
+   "entries": [
+    {
+     "id": "2021-10-25-business-analytics",
+     "topic": "Business Analytics"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-10-07-the-data-science-course-2021-complete-data-science",
+   "type": "entry",
+   "label": "The Data Science Course 2021: Complete Data Science Bootcamp",
+   "domain": "ds",
+   "domain_name": "Data Science",
+   "platform": "Udemy",
+   "status": "done",
+   "tags": [],
+   "url": "https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/",
+   "entries": [
+    {
+     "id": "2021-10-07-the-data-science-course-2021-complete-data-science",
+     "topic": "The Data Science Course 2021: Complete Data Science Bootcamp"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-08-19-improve-your-business-analysis-skills",
+   "type": "entry",
+   "label": "Improve Your Business Analysis Skills",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "data analysis"
+   ],
+   "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
+   "entries": [
+    {
+     "id": "2021-08-19-improve-your-business-analysis-skills",
+     "topic": "Improve Your Business Analysis Skills"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-08-01-become-a-bi-specialist",
+   "type": "entry",
+   "label": "Become a BI Specialist",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "bi"
+   ],
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
+   "entries": [
+    {
+     "id": "2021-08-01-become-a-bi-specialist",
+     "topic": "Become a BI Specialist"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-07-31-become-a-ba-expert",
+   "type": "entry",
+   "label": "Become a BA Expert",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "data analysis"
+   ],
+   "url": "https://www.linkedin.com/learning/paths/become-a-business-analytics-expert",
+   "entries": [
+    {
+     "id": "2021-07-31-become-a-ba-expert",
+     "topic": "Become a BA Expert"
+    }
+   ],
+   "degree": 0
+  },
+  {
+   "id": "e:2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "type": "entry",
+   "label": "Customer Insights and Consumer Analytics for Organizations: Concepts",
+   "domain": "data",
+   "domain_name": "Data & Analytics",
+   "platform": "LinkedIn Learning",
+   "status": "done",
+   "tags": [
+    "data analysis",
+    "marketing"
+   ],
+   "url": "https://www.linkedin.com/learning/customer-insights-and-consumer-analytics-for-organizations-concepts",
+   "entries": [
+    {
+     "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
+     "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts"
     }
    ],
    "degree": 0
@@ -17366,44 +17829,6 @@
    "degree": 10
   },
   {
-   "id": "e:2026-12-25-6000",
-   "type": "entry",
-   "label": "网购达人，二十五分钟教你年省6000",
-   "domain": "fin",
-   "domain_name": "Finance & Economics",
-   "platform": "NetEase",
-   "status": "done",
-   "tags": [],
-   "url": "",
-   "entries": [
-    {
-     "id": "2026-12-25-6000",
-     "topic": "网购达人，二十五分钟教你年省6000"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
-   "type": "entry",
-   "label": "Speak Like a Pro: Public Speaking for Professionals",
-   "domain": "comm",
-   "domain_name": "Communications",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [
-    "public speaking"
-   ],
-   "url": "https://www.udemy.com/course/speak-like-a-pro-public-speaking-for-professionals/",
-   "entries": [
-    {
-     "id": "2026-12-24-speak-like-a-pro-public-speaking-for-professionals",
-     "topic": "Speak Like a Pro: Public Speaking for Professionals"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2026-12-24-practitioner-certificate-in-personal-data-protection-singapore-wsq",
    "type": "entry",
    "label": "Practitioner Certificate in Personal Data Protection (Singapore) (WSQ)",
@@ -17444,26 +17869,6 @@
     }
    ],
    "degree": 3
-  },
-  {
-   "id": "e:2026-12-24-data-visualization-for-decision-makers-and-leaders",
-   "type": "entry",
-   "label": "Data Visualization for Decision Makers and Leaders",
-   "domain": "viz",
-   "domain_name": "Visual Thinking & Storytelling",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [
-    "data visualization"
-   ],
-   "url": "https://www.udemy.com/",
-   "entries": [
-    {
-     "id": "2026-12-24-data-visualization-for-decision-makers-and-leaders",
-     "topic": "Data Visualization for Decision Makers and Leaders"
-    }
-   ],
-   "degree": 0
   },
   {
    "id": "e:2026-07-06-teaching-ai-fluency",
@@ -17533,26 +17938,6 @@
     {
      "id": "2025-12-09-e-720",
      "topic": "小E 720"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2025-02-11-ai-ethics",
-   "type": "entry",
-   "label": "AI Ethics",
-   "domain": "gov",
-   "domain_name": "Data & AI Governance",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "responsible ai"
-   ],
-   "url": "https://www.linkedin.com/learning/",
-   "entries": [
-    {
-     "id": "2025-02-11-ai-ethics",
-     "topic": "AI Ethics"
     }
    ],
    "degree": 0
@@ -17763,24 +18148,6 @@
    "degree": 2
   },
   {
-   "id": "e:2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
-   "type": "entry",
-   "label": "Artificial Intelligence and the Future of Work (2021)",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [],
-   "url": "https://www.udemy.com/course/the-rise-of-artificial-intelligence-at-work-in-2019-beyond/",
-   "entries": [
-    {
-     "id": "2021-12-20-artificial-intelligence-and-the-future-of-work-2021",
-     "topic": "Artificial Intelligence and the Future of Work (2021)"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
    "type": "entry",
    "label": "Advanced Artificial Intelligence in App Creation (2021)",
@@ -17794,24 +18161,6 @@
     {
      "id": "2021-12-20-advanced-artificial-intelligence-in-app-creation-2021",
      "topic": "Advanced Artificial Intelligence in App Creation (2021)"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-12-19-ace-your-career-with-the-power-of-artificial",
-   "type": "entry",
-   "label": "Ace your career with the Power of Artificial Intelligence",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [],
-   "url": "https://www.udemy.com/course/ace-your-career-with-the-power-of-artificial-intelligence/",
-   "entries": [
-    {
-     "id": "2021-12-19-ace-your-career-with-the-power-of-artificial",
-     "topic": "Ace your career with the Power of Artificial Intelligence"
     }
    ],
    "degree": 0
@@ -17835,26 +18184,6 @@
    "degree": 0
   },
   {
-   "id": "e:2021-10-26-data-analytics",
-   "type": "entry",
-   "label": "Data Analytics",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data analysis"
-   ],
-   "url": "https://365datascience.com/",
-   "entries": [
-    {
-     "id": "2021-10-26-data-analytics",
-     "topic": "Data Analytics"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2021-10-20-morning-english",
    "type": "entry",
    "label": "Morning English",
@@ -17868,87 +18197,6 @@
     {
      "id": "2021-10-20-morning-english",
      "topic": "Morning English"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-08-19-improve-your-business-analysis-skills",
-   "type": "entry",
-   "label": "Improve Your Business Analysis Skills",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "data analysis"
-   ],
-   "url": "https://www.linkedin.com/learning/paths/improve-your-business-analysis-skills",
-   "entries": [
-    {
-     "id": "2021-08-19-improve-your-business-analysis-skills",
-     "topic": "Improve Your Business Analysis Skills"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-08-01-become-a-bi-specialist",
-   "type": "entry",
-   "label": "Become a BI Specialist",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "bi"
-   ],
-   "url": "https://www.linkedin.com/learning/paths/become-a-business-intelligence-specialist",
-   "entries": [
-    {
-     "id": "2021-08-01-become-a-bi-specialist",
-     "topic": "Become a BI Specialist"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-07-31-become-a-ba-expert",
-   "type": "entry",
-   "label": "Become a BA Expert",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "data analysis"
-   ],
-   "url": "https://www.linkedin.com/learning/paths/become-a-business-analytics-expert",
-   "entries": [
-    {
-     "id": "2021-07-31-become-a-ba-expert",
-     "topic": "Become a BA Expert"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
-   "type": "entry",
-   "label": "Customer Insights and Consumer Analytics for Organizations: Concepts",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "data analysis",
-    "marketing"
-   ],
-   "url": "https://www.linkedin.com/learning/customer-insights-and-consumer-analytics-for-organizations-concepts",
-   "entries": [
-    {
-     "id": "2021-07-28-customer-insights-and-consumer-analytics-for-organizations-concepts",
-     "topic": "Customer Insights and Consumer Analytics for Organizations: Concepts"
     }
    ],
    "degree": 0
@@ -17985,48 +18233,6 @@
     {
      "id": "2026-09-22-transforming-your-business-with-ai-insead",
      "topic": "Transforming Your Business with AI - Insead"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-10-05-starting-a-career-in-data-science-ken-jee",
-   "type": "entry",
-   "label": "Starting a Career in Data Science (Ken Jee)",
-   "domain": "career",
-   "domain_name": "Career & Exams",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data-science",
-    "career"
-   ],
-   "url": "https://365datascience.com/courses/starting-a-career-in-data-science-project-portfolio-resume-and-interview-process/",
-   "entries": [
-    {
-     "id": "2026-10-05-starting-a-career-in-data-science-ken-jee",
-     "topic": "Starting a Career in Data Science (Ken Jee)"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2026-10-05-git-and-github",
-   "type": "entry",
-   "label": "Git and GitHub",
-   "domain": "prog",
-   "domain_name": "Programming & Dev Tools",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "git",
-    "github"
-   ],
-   "url": "https://365datascience.com/courses/git-and-github/",
-   "entries": [
-    {
-     "id": "2026-10-05-git-and-github",
-     "topic": "Git and GitHub"
     }
    ],
    "degree": 0
@@ -18477,114 +18683,6 @@
     {
      "id": "2022-11-20-machine-learning-in-excel",
      "topic": "Machine Learning in Excel"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-11-09-data-driven-business-growth",
-   "type": "entry",
-   "label": "Data-Driven Business Growth",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [],
-   "url": "https://365datascience.com/courses/data-driven-business-growth/",
-   "entries": [
-    {
-     "id": "2022-11-09-data-driven-business-growth",
-     "topic": "Data-Driven Business Growth"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-10-01-essential-non-technical-skills-of-effective-data-scientists",
-   "type": "entry",
-   "label": "Essential Non-Technical Skills of Effective Data Scientists",
-   "domain": "ds",
-   "domain_name": "Data Science",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [],
-   "url": "https://www.udemy.com/course/essential-non-technical-skills-of-effective-data-scientists/",
-   "entries": [
-    {
-     "id": "2022-10-01-essential-non-technical-skills-of-effective-data-scientists",
-     "topic": "Essential Non-Technical Skills of Effective Data Scientists"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2022-02-06-ibm-data-science",
-   "type": "entry",
-   "label": "IBM data science",
-   "domain": "ds",
-   "domain_name": "Data Science",
-   "platform": "Coursera Plus",
-   "status": "done",
-   "tags": [],
-   "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
-   "entries": [
-    {
-     "id": "2022-02-06-ibm-data-science",
-     "topic": "IBM data science"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-11-14-product-management-for-ai-data-science",
-   "type": "entry",
-   "label": "Product Management for AI & Data Science",
-   "domain": "sys",
-   "domain_name": "System & Product Design",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [],
-   "url": "https://365datascience.com/courses/product-management-for-ai-data-science/",
-   "entries": [
-    {
-     "id": "2021-11-14-product-management-for-ai-data-science",
-     "topic": "Product Management for AI & Data Science"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-11-12-ai-applications-for-business-success",
-   "type": "entry",
-   "label": "AI Applications for Business Success",
-   "domain": "aiap",
-   "domain_name": "Applied AI",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [],
-   "url": "https://365datascience.com/courses/ai-applications-for-business-success/",
-   "entries": [
-    {
-     "id": "2021-11-12-ai-applications-for-business-success",
-     "topic": "AI Applications for Business Success"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-10-07-the-data-science-course-2021-complete-data-science",
-   "type": "entry",
-   "label": "The Data Science Course 2021: Complete Data Science Bootcamp",
-   "domain": "ds",
-   "domain_name": "Data Science",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [],
-   "url": "https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/",
-   "entries": [
-    {
-     "id": "2021-10-07-the-data-science-course-2021-complete-data-science",
-     "topic": "The Data Science Course 2021: Complete Data Science Bootcamp"
     }
    ],
    "degree": 0
@@ -20630,27 +20728,6 @@
    "degree": 0
   },
   {
-   "id": "e:2025-05-07-leading-responsible-ai-in-organizations",
-   "type": "entry",
-   "label": "Leading Responsible AI in Organizations",
-   "domain": "gov",
-   "domain_name": "Data & AI Governance",
-   "platform": "LinkedIn Learning",
-   "status": "done",
-   "tags": [
-    "ai leadership",
-    "responsible ai"
-   ],
-   "url": "https://www.linkedin.com/learning/leading-responsible-ai-in-organizations",
-   "entries": [
-    {
-     "id": "2025-05-07-leading-responsible-ai-in-organizations",
-     "topic": "Leading Responsible AI in Organizations"
-    }
-   ],
-   "degree": 1
-  },
-  {
    "id": "e:2025-03-04-finance-for-managers-professional-certificate",
    "type": "entry",
    "label": "Finance for Managers Professional Certificate",
@@ -20736,70 +20813,6 @@
    "degree": 0
   },
   {
-   "id": "e:2024-12-10-lakehouse-fundamentals",
-   "type": "entry",
-   "label": "Lakehouse Fundamentals",
-   "domain": "deng",
-   "domain_name": "Data Engineering & Infra",
-   "platform": "Databricks",
-   "status": "done",
-   "tags": [
-    "data architecture",
-    "databricks"
-   ],
-   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
-   "entries": [
-    {
-     "id": "2024-12-10-lakehouse-fundamentals",
-     "topic": "Lakehouse Fundamentals"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2024-12-09-generative-ai-fundamentals-databricks",
-   "type": "entry",
-   "label": "Generative AI Fundamentals (Databricks)",
-   "domain": "ai",
-   "domain_name": "AI & LLMs",
-   "platform": "Databricks",
-   "status": "done",
-   "tags": [
-    "databricks",
-    "gen ai",
-    "llms"
-   ],
-   "url": "https://www.databricks.com/training/catalog/generative-ai-fundamentals-accreditation-1811",
-   "entries": [
-    {
-     "id": "2024-12-09-generative-ai-fundamentals-databricks",
-     "topic": "Generative AI Fundamentals (Databricks)"
-    }
-   ],
-   "degree": 1
-  },
-  {
-   "id": "e:2024-12-09-dbr-fundamentals",
-   "type": "entry",
-   "label": "DBR Fundamentals",
-   "domain": "deng",
-   "domain_name": "Data Engineering & Infra",
-   "platform": "Databricks",
-   "status": "done",
-   "tags": [
-    "cloud",
-    "databricks"
-   ],
-   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
-   "entries": [
-    {
-     "id": "2024-12-09-dbr-fundamentals",
-     "topic": "DBR Fundamentals"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2024-07-25-google-advanced-data-analytics-professional-certificate",
    "type": "entry",
    "label": "Google Advanced Data Analytics Professional Certificate",
@@ -20857,28 +20870,6 @@
     {
      "id": "2023-11-14-corporate-strategy",
      "topic": "Corporate Strategy"
-    }
-   ],
-   "degree": 0
-  },
-  {
-   "id": "e:2021-10-25-business-analytics",
-   "type": "entry",
-   "label": "Business Analytics",
-   "domain": "data",
-   "domain_name": "Data & Analytics",
-   "platform": "365 Data Science",
-   "status": "done",
-   "tags": [
-    "data analysis",
-    "excel",
-    "statistics"
-   ],
-   "url": "https://365datascience.com/courses/introduction-to-business-analytics/",
-   "entries": [
-    {
-     "id": "2021-10-25-business-analytics",
-     "topic": "Business Analytics"
     }
    ],
    "degree": 0
@@ -25563,26 +25554,6 @@
    "degree": 2
   },
   {
-   "id": "e:2024-07-24-business-presentation-skills-excellence-made-easy",
-   "type": "entry",
-   "label": "Business Presentation Skills - Excellence Made Easy",
-   "domain": "comm",
-   "domain_name": "Communications",
-   "platform": "Udemy",
-   "status": "done",
-   "tags": [
-    "presentation"
-   ],
-   "url": "https://www.udemy.com/course/the-engaging-presenter/learn/lecture/6318880#overview",
-   "entries": [
-    {
-     "id": "2024-07-24-business-presentation-skills-excellence-made-easy",
-     "topic": "Business Presentation Skills - Excellence Made Easy"
-    }
-   ],
-   "degree": 0
-  },
-  {
    "id": "e:2024-07-20-python",
    "type": "entry",
    "label": "Python数据分析",
@@ -26402,6 +26373,18 @@
    "type": "reference"
   },
   {
+   "source": "e:2025-05-07-leading-responsible-ai-in-organizations",
+   "target": "e:2025-07-29-ai-leadership",
+   "type": "tags",
+   "shared": 2
+  },
+  {
+   "source": "e:2024-12-09-generative-ai-fundamentals-databricks",
+   "target": "e:2024-07-19-ai-fundamentals",
+   "type": "tags",
+   "shared": 2
+  },
+  {
    "source": "e:2026-12-25-cld-20-tool-use-with-the-messages-api",
    "target": "e:2026-12-25-cld-19-building-with-the-claude-api",
    "type": "tags",
@@ -26804,12 +26787,6 @@
    "shared": 2
   },
   {
-   "source": "e:2025-05-07-leading-responsible-ai-in-organizations",
-   "target": "e:2025-07-29-ai-leadership",
-   "type": "tags",
-   "shared": 2
-  },
-  {
    "source": "e:2025-03-04-finance-for-managers-professional-certificate",
    "target": "e:2025-02-14-cfi-corporate-finance-foundations-professional-certificate",
    "type": "tags",
@@ -26908,12 +26885,6 @@
   {
    "source": "e:2025-02-01-generative-ai-for-data-scientists-specialization",
    "target": "e:2025-01-23-generative-ai-leadership-strategy-specialization",
-   "type": "tags",
-   "shared": 2
-  },
-  {
-   "source": "e:2024-12-09-generative-ai-fundamentals-databricks",
-   "target": "e:2024-07-19-ai-fundamentals",
    "type": "tags",
    "shared": 2
   },
